@@ -1,5 +1,34 @@
 [
   {
+    "id": "quequito-galletas-mexican-chocolate",
+    "titulo": "Galletas Mexican Chocolate",
+    "autoria": "quequito — septiembre 2026",
+    "ingredientes": [
+      "65 g avena tostada",
+      "30 g quinua tostada (base 2:1 avena:quinua)",
+      "25 g cacao en polvo",
+      "1 huevo (50 g)",
+      "21 g miel de abeja",
+      "39 g miel maple sin azúcar",
+      "14 g alulosa en polvo",
+      "19 g ricotta",
+      "22 g jugo de naranja",
+      "Canela y vainilla, al gusto",
+      "2,5 g polvo de hornear",
+      "Chocolate para templar (opcional, para el piso)"
+    ],
+    "pasos": [
+      "Tostar la avena y la quinua juntas hasta que doren y la quinua \"reviente\".",
+      "Mezclar la base tostada con el cacao y el polvo de hornear.",
+      "Batir el huevo con la miel de abeja, la miel maple, la alulosa, la ricotta, el jugo de naranja, la canela y la vainilla.",
+      "Unir ambas mezclas hasta formar una masa.",
+      "Formar 9 galletas.",
+      "Opcional: templar chocolate y bañar la base (el \"piso\") de cada galleta antes de que enfríen del todo.",
+      "Hornear hasta que estén firmes por fuera."
+    ],
+    "notas": "62 kcal, 3g proteína por galleta (9 galletas). Base 2:1 avena:quinua, misma familia que las galletas de avena-quinua-limón pero con perfil mexicano: cacao, canela, naranja. El piso de chocolate templado es opcional."
+  },
+  {
     "id": "seed-quequito-manzana-verde",
     "titulo": "Quequito de manzana verde con canela",
     "autoria": "con 'después' — agosto 2026",
@@ -31,11 +60,21 @@
     "titulo": "Quequito de avena, quinua y cacao",
     "autoria": "quequito — julio 2026",
     "ingredientes": [
-      "150 g quinua cruda (para cocer)", "300 ml agua (para cocer la quinua)",
-      "180 g avena molida", "36 g cacao en polvo", "4 g polvo de hornear", "2 g canela en polvo",
-      "4 huevos", "125 g ricotta", "260 g yogur natural proteico endulzado",
-      "90 g leche (ajustar al final)", "1 mandarina, zeste",
-      "30 g miel", "30 g alulosa en polvo", "30 g jarabe de alulosa", "10 g vinagre"
+      "150 g quinua cruda (para cocer)",
+      "300 ml agua (para cocer la quinua)",
+      "180 g avena molida",
+      "36 g cacao en polvo",
+      "4 g polvo de hornear",
+      "2 g canela en polvo",
+      "4 huevos",
+      "125 g ricotta",
+      "260 g yogur natural proteico endulzado",
+      "90 g leche (ajustar al final)",
+      "1 mandarina, zeste",
+      "30 g miel",
+      "30 g alulosa en polvo",
+      "30 g jarabe de alulosa",
+      "10 g vinagre"
     ],
     "pasos": [
       "Cocinar la quinua: enjuagar, hervir con el agua 15 min tapada, reposar 5 min tapada, enfriar.",
@@ -54,8 +93,14 @@
     "titulo": "Scones dulces clásicos",
     "autoria": "quequito — julio 2026",
     "ingredientes": [
-      "260 g harina", "14 g polvo de hornear", "1,5 g sal", "40 g azúcar",
-      "90 g mantequilla fría, en cubos", "1 huevo", "120 g leche fría o crema", "5 g esencia de vainilla"
+      "260 g harina",
+      "14 g polvo de hornear",
+      "1,5 g sal",
+      "40 g azúcar",
+      "90 g mantequilla fría, en cubos",
+      "1 huevo",
+      "120 g leche fría o crema",
+      "5 g esencia de vainilla"
     ],
     "pasos": [
       "Horno a 200°C. Bandeja con papel manteca.",
@@ -73,8 +118,15 @@
     "titulo": "Empanaditas dulces de manzana escondida",
     "autoria": "quequito — agosto 2026",
     "ingredientes": [
-      "250 g harina blanca", "125 g mantequilla fría, en cubos (para la masa)", "3 g azúcar", "2 g sal", "60 g agua helada",
-      "2 manzanas verdes, en cubitos pequeños", "20 g mantequilla (para el relleno)", "30 g miel", "4 g canela en polvo",
+      "250 g harina blanca",
+      "125 g mantequilla fría, en cubos (para la masa)",
+      "3 g azúcar",
+      "2 g sal",
+      "60 g agua helada",
+      "2 manzanas verdes, en cubitos pequeños",
+      "20 g mantequilla (para el relleno)",
+      "30 g miel",
+      "4 g canela en polvo",
       "1 huevo batido (para pincelar)"
     ],
     "pasos": [
@@ -91,9 +143,18 @@
     "titulo": "Quequito de chocolate y canela, sin azúcar",
     "autoria": "quequito — agosto 2026",
     "ingredientes": [
-      "180 g harina", "35 g cacao en polvo", "6 g polvo de hornear", "4 g canela en polvo", "2 g sal",
-      "3 huevos", "100 g mantequilla derretida", "100 g yogur natural", "60 g leche (ajustar)",
-      "60 g alulosa en polvo", "60 g jarabe de alulosa", "20 g miel de abeja (para dorado)"
+      "180 g harina",
+      "35 g cacao en polvo",
+      "6 g polvo de hornear",
+      "4 g canela en polvo",
+      "2 g sal",
+      "3 huevos",
+      "100 g mantequilla derretida",
+      "100 g yogur natural",
+      "60 g leche (ajustar)",
+      "60 g alulosa en polvo",
+      "60 g jarabe de alulosa",
+      "20 g miel de abeja (para dorado)"
     ],
     "pasos": [
       "Horno a 180°C. Preparar molde mediano.",
@@ -110,10 +171,21 @@
     "titulo": "Quequito de chocolate y canela, molde grande con topping de quinua tostada",
     "autoria": "quequito — agosto 2026",
     "ingredientes": [
-      "160 g harina blanca", "120 g avena entera", "120 g avena molida", "72 g cacao en polvo",
-      "13 g polvo de hornear", "8 g canela en polvo", "5 g sal", "6 huevos",
-      "144 g mantequilla derretida", "240 g yogur natural", "96 g ricotta", "112 g leche (ajustar)",
-      "112 g alulosa en polvo", "112 g jarabe de alulosa", "40 g miel de abeja (para dorado)",
+      "160 g harina blanca",
+      "120 g avena entera",
+      "120 g avena molida",
+      "72 g cacao en polvo",
+      "13 g polvo de hornear",
+      "8 g canela en polvo",
+      "5 g sal",
+      "6 huevos",
+      "144 g mantequilla derretida",
+      "240 g yogur natural",
+      "96 g ricotta",
+      "112 g leche (ajustar)",
+      "112 g alulosa en polvo",
+      "112 g jarabe de alulosa",
+      "40 g miel de abeja (para dorado)",
       "60 g quinua cruda (para tostar de topping)"
     ],
     "pasos": [
@@ -133,8 +205,14 @@
     "titulo": "Bizcocho de vainilla para torta de cumpleaños (20 cm) — con manjar, durazno y chantilly",
     "autoria": "quequito — septiembre 2026",
     "ingredientes": [
-      "250 g harina", "10 g polvo de hornear", "3 g sal", "150 g mantequilla a temperatura ambiente",
-      "180 g azúcar", "4 huevos", "120 g leche", "8 g esencia de vainilla",
+      "250 g harina",
+      "10 g polvo de hornear",
+      "3 g sal",
+      "150 g mantequilla a temperatura ambiente",
+      "180 g azúcar",
+      "4 huevos",
+      "120 g leche",
+      "8 g esencia de vainilla",
       "Relleno por capa: 200-250 g manjar, 150-200 g durazno en conserva escurrido",
       "Cobertura: crema para batir 34%+ de materia grasa, bien fría, con azúcar"
     ],
@@ -201,10 +279,15 @@
     "titulo": "Galletas de avena, quinua y limón (sin harina blanca)",
     "autoria": "quequito — abril/mayo 2026",
     "ingredientes": [
-      "100 g avena molida", "38 g avena molida extra (reemplaza la harina blanca)",
+      "100 g avena molida",
+      "38 g avena molida extra (reemplaza la harina blanca)",
       "15-20 g quinua tostada (en sartén seca hasta que \"reviente\")",
-      "25 ml miel", "25 g alulosa en polvo", "35 g yogur natural (o ricotta)",
-      "1 huevo", "Ralladura de 1 limón + jugo de medio limón", "½ cda polvo de hornear"
+      "25 ml miel",
+      "25 g alulosa en polvo",
+      "35 g yogur natural (o ricotta)",
+      "1 huevo",
+      "Ralladura de 1 limón + jugo de medio limón",
+      "½ cda polvo de hornear"
     ],
     "pasos": [
       "Tostar la avena y la quinua juntas en sartén seca, 2-5 min, hasta que doren y la quinua \"reviente\" — da sabor a nuez y textura crocante.",
