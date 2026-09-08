@@ -1,0 +1,323 @@
+[
+  {
+    "id": "seed-quequito-manzana-verde",
+    "titulo": "Quequito de manzana verde con canela",
+    "autoria": "con 'después' — agosto 2026",
+    "ingredientes": [
+      "1 cucharada grande de mantequilla, derretida",
+      "2 huevos",
+      "1/2 taza de alulosa (o azúcar)",
+      "2 cucharadas de yogur natural",
+      "1 taza de harina",
+      "1 cucharadita de polvo de hornear",
+      "1 cucharadita generosa de canela",
+      "2 manzanas verdes, en láminas finas (mandolina)",
+      "azúcar y canela extra, para espolvorear"
+    ],
+    "pasos": [
+      "Derretir la mantequilla.",
+      "Batir los huevos con la alulosa hasta que estén esponjosos.",
+      "Agregar la mantequilla derretida y el yogur natural.",
+      "Aparte, mezclar la harina con el polvo de hornear y la canela.",
+      "Juntar todo sin batir de más.",
+      "Cortar las manzanas en láminas finas. Mezclar la mitad dentro de la masa.",
+      "Disponer la otra mitad arriba en abanico. Espolvorear azúcar y canela encima.",
+      "Horno a 180°C, 35–40 minutos, hasta que un palito salga limpio."
+    ],
+    "notas": "Salió bien a la primera. Para la próxima: pasar las láminas de arriba por mantequilla antes de hornear — se caramelizan y doran mejor."
+  },
+  {
+    "id": "quequito-avena-quinua-cacao",
+    "titulo": "Quequito de avena, quinua y cacao",
+    "autoria": "quequito — julio 2026",
+    "ingredientes": [
+      "150 g quinua cruda (para cocer)", "300 ml agua (para cocer la quinua)",
+      "180 g avena molida", "36 g cacao en polvo", "4 g polvo de hornear", "2 g canela en polvo",
+      "4 huevos", "125 g ricotta", "260 g yogur natural proteico endulzado",
+      "90 g leche (ajustar al final)", "1 mandarina, zeste",
+      "30 g miel", "30 g alulosa en polvo", "30 g jarabe de alulosa", "10 g vinagre"
+    ],
+    "pasos": [
+      "Cocinar la quinua: enjuagar, hervir con el agua 15 min tapada, reposar 5 min tapada, enfriar.",
+      "Horno a 180°C. Enmantecar/enharinar un molde grande.",
+      "Mezclar en seco: avena, cacao, polvo de hornear, canela.",
+      "Batir huevos con ricotta, yogur, miel, alulosa en polvo y jarabe de alulosa. Agregar zeste de mandarina.",
+      "Incorporar la quinua cocida fría a los húmedos. Sumar los secos de a poco. Agregar leche hasta cinta espesa.",
+      "Agregar el vinagre al final, mezclar suave. Volcar en el molde.",
+      "Hornear 35-45 min hasta que el palillo salga limpio.",
+      "Enfriar 10-15 min en el molde antes de desmoldar."
+    ],
+    "notas": "Base sin harina — avena y quinua cocida hacen de estructura. El vinagre va al final para no perder el efecto con el polvo de hornear. Con esta cantidad de base seca puede necesitar más leche de la indicada."
+  },
+  {
+    "id": "quequito-scones-dulces",
+    "titulo": "Scones dulces clásicos",
+    "autoria": "quequito — julio 2026",
+    "ingredientes": [
+      "260 g harina", "14 g polvo de hornear", "1,5 g sal", "40 g azúcar",
+      "90 g mantequilla fría, en cubos", "1 huevo", "120 g leche fría o crema", "5 g esencia de vainilla"
+    ],
+    "pasos": [
+      "Horno a 200°C. Bandeja con papel manteca.",
+      "Mezclar harina, polvo de hornear, sal y azúcar.",
+      "Incorporar la mantequilla fría con los dedos o un tenedor, hasta migas gruesas — sin que se derrita.",
+      "Batir el huevo con la leche y la vainilla. Agregar a los secos, unir solo hasta formar masa.",
+      "Formar un disco de ~3 cm de alto. Cortar en 8 triángulos o con cortador redondo.",
+      "Hornear 15 min hasta dorar arriba.",
+      "Entibiar 5 min antes de servir."
+    ],
+    "notas": "Cuanto más fría la mantequilla y menos se manipule la masa, más hojaldrados quedan. Rinde 8-9 scones de ~65g."
+  },
+  {
+    "id": "quequito-empanaditas-manzana-escondida",
+    "titulo": "Empanaditas dulces de manzana escondida",
+    "autoria": "quequito — agosto 2026",
+    "ingredientes": [
+      "250 g harina blanca", "125 g mantequilla fría, en cubos (para la masa)", "3 g azúcar", "2 g sal", "60 g agua helada",
+      "2 manzanas verdes, en cubitos pequeños", "20 g mantequilla (para el relleno)", "30 g miel", "4 g canela en polvo",
+      "1 huevo batido (para pincelar)"
+    ],
+    "pasos": [
+      "Masa: mezclar harina, azúcar y sal. Incorporar mantequilla fría a migas gruesas. Agregar agua helada de a poco hasta unir. Disco, film, refrigerar 30 min.",
+      "Relleno: saltear la manzana en cubitos con mantequilla hasta ablandar. Agregar miel y canela, cocinar hasta espesar y que casi se deshaga. Enfriar.",
+      "Estirar la masa fría, cortar círculos. Rellenar, doblar y sellar con tenedor.",
+      "Pincelar con huevo batido. Hornear a 190°C 20 min hasta dorar.",
+      "Entibiar antes de comer — el relleno queda muy caliente recién salido."
+    ],
+    "notas": "Cuanto más chico el cubito de manzana, más se deshace al saltear y menos se nota que es manzana verde — casi queda como mermelada espesa."
+  },
+  {
+    "id": "quequito-chocolate-canela-sin-azucar",
+    "titulo": "Quequito de chocolate y canela, sin azúcar",
+    "autoria": "quequito — agosto 2026",
+    "ingredientes": [
+      "180 g harina", "35 g cacao en polvo", "6 g polvo de hornear", "4 g canela en polvo", "2 g sal",
+      "3 huevos", "100 g mantequilla derretida", "100 g yogur natural", "60 g leche (ajustar)",
+      "60 g alulosa en polvo", "60 g jarabe de alulosa", "20 g miel de abeja (para dorado)"
+    ],
+    "pasos": [
+      "Horno a 180°C. Preparar molde mediano.",
+      "Mezclar secos: harina, cacao, polvo de hornear, canela, sal.",
+      "Batir huevos con mantequilla, yogur, alulosa en polvo, jarabe de alulosa y miel.",
+      "Incorporar secos de a poco. Agregar leche hasta cinta espesa.",
+      "Volcar y hornear 35 min, chequear con palillo desde los 30.",
+      "Enfriar 10-15 min en el molde antes de desmoldar."
+    ],
+    "notas": "La miel va en menor cantidad — es la única de los tres endulzantes que aporta azúcares reductores reales para el dorado (Maillard), no está para endulzar."
+  },
+  {
+    "id": "quequito-chocolate-canela-molde-grande-quinua",
+    "titulo": "Quequito de chocolate y canela, molde grande con topping de quinua tostada",
+    "autoria": "quequito — agosto 2026",
+    "ingredientes": [
+      "160 g harina blanca", "120 g avena entera", "120 g avena molida", "72 g cacao en polvo",
+      "13 g polvo de hornear", "8 g canela en polvo", "5 g sal", "6 huevos",
+      "144 g mantequilla derretida", "240 g yogur natural", "96 g ricotta", "112 g leche (ajustar)",
+      "112 g alulosa en polvo", "112 g jarabe de alulosa", "40 g miel de abeja (para dorado)",
+      "60 g quinua cruda (para tostar de topping)"
+    ],
+    "pasos": [
+      "Tostar la quinua cruda en sartén seca 4-5 min hasta que salte y huela tostado. Reservar fría.",
+      "Horno a 180°C. Preparar molde rectangular de 30x12x9 cm.",
+      "Mezclar secos: harinas, avenas, cacao, polvo de hornear, canela, sal.",
+      "Batir huevos con mantequilla, yogur, ricotta, alulosa en polvo, jarabe de alulosa y miel.",
+      "Incorporar secos de a poco. Agregar leche hasta cinta espesa — la avena entera absorbe más.",
+      "Volcar en el molde (debería llegar a ~5 cm de alto). Esparcir la quinua tostada encima.",
+      "Hornear 45 min hasta que el palillo salga limpio.",
+      "Enfriar 15 min en el molde antes de desmoldar."
+    ],
+    "notas": "Ricotta baja a propósito (96g) por ser el ingrediente caro — el yogur (240g) hace la mayor parte del trabajo de humedad. Avena entera y molida acompañan a la harina blanca, no la reemplazan del todo."
+  },
+  {
+    "id": "quequito-bizcocho-cumpleanos-20cm",
+    "titulo": "Bizcocho de vainilla para torta de cumpleaños (20 cm) — con manjar, durazno y chantilly",
+    "autoria": "quequito — septiembre 2026",
+    "ingredientes": [
+      "250 g harina", "10 g polvo de hornear", "3 g sal", "150 g mantequilla a temperatura ambiente",
+      "180 g azúcar", "4 huevos", "120 g leche", "8 g esencia de vainilla",
+      "Relleno por capa: 200-250 g manjar, 150-200 g durazno en conserva escurrido",
+      "Cobertura: crema para batir 34%+ de materia grasa, bien fría, con azúcar"
+    ],
+    "pasos": [
+      "Horno a 175°C. Enmantecar y enharinar el molde de 20 cm.",
+      "Mezclar secos: harina, polvo de hornear, sal.",
+      "Cremar mantequilla con azúcar 3-4 min hasta aclarar.",
+      "Agregar huevos de a uno, batiendo bien entre cada uno. Sumar la vainilla.",
+      "Incorporar los secos alternando con la leche, en 3 tandas. Mezclar solo hasta integrar.",
+      "Volcar en el molde y hornear 40 min hasta que el palillo salga limpio.",
+      "Enfriar 15 min en el molde, desmoldar y enfriar del todo antes de cortar.",
+      "Cortar en capas cuando esté frío (no dividir la masa cruda). Rellenar cada capa con manjar y durazno escurrido.",
+      "Batir la crema bien fría (bowl frío también) 3-6 min hasta picos firmes, agregando el azúcar a mitad de camino.",
+      "Cubrir la torta con la crema chantilly y decorar con durazno reservado."
+    ],
+    "notas": "Bizcocho firme a propósito — aguanta armados de 2-3 pisos sin aplastarse. Escurrir bien el durazno o empapa el bizcocho. La crema está lista cuando, al inclinar el bowl, no se mueve."
+  },
+  {
+    "id": "quequito-pavo-marinado-mandarina",
+    "titulo": "Muslos de pavo marinados en mandarina",
+    "autoria": "quequito — julio 2026",
+    "ingredientes": [
+      "Muslos de pavo deshuesados",
+      "Jugo de mandarina",
+      "Zeste de mandarina",
+      "Aceite",
+      "Sal (o soya)",
+      "Una cucharadita de miel o azúcar, para ayudar al dorado"
+    ],
+    "pasos": [
+      "Mezclar el jugo de mandarina con aceite y sal para diluir la acidez — evita que la superficie de la carne se \"cocine\" como ceviche.",
+      "Agregar el zeste de mandarina para reforzar el aroma cítrico sin sumar más ácido.",
+      "Sumar la miel o azúcar para ayudar a que dore bien al cocinar.",
+      "Marinar los muslos 2-4 horas — con base cítrica, toda la noche ya es zona de riesgo para la textura.",
+      "Cocinar como se prefiera (horno, sartén o parrilla) hasta que esté bien cocido."
+    ],
+    "notas": "El pavo deshuesado sin piel se seca fácil — la grasa del aceite y el azúcar de la miel ayudan a compensar eso. Surgió por un frente de mal tiempo que dejó el supermercado sin pollo."
+  },
+  {
+    "id": "quequito-flan-vainilla-proteico",
+    "titulo": "Flan de vainilla proteico",
+    "autoria": "quequito — mayo 2026",
+    "ingredientes": [
+      "1 L leche Soprole Protein+ vainilla semidescremada (o leche con proteína similar)",
+      "6 huevos",
+      "Un chorrito de jarabe de alulosa (~15-20 g)",
+      "1 cucharada de miel (~15 g)",
+      "1 cucharada de alulosa en polvo (~12 g)",
+      "Vainilla"
+    ],
+    "pasos": [
+      "Calentar la leche a 60-70°C — sin que hierva, para no dañar las proteínas del suero.",
+      "Batir los huevos con la miel, la alulosa en polvo y la vainilla hasta integrar.",
+      "Agregar la leche tibia de a poco a los huevos, batiendo constantemente (templar).",
+      "Sumar el jarabe de alulosa. Colar la mezcla.",
+      "Verter en molde para flan (o moldes individuales). Hornear a 160°C en baño María, 50-60 minutos.",
+      "La prueba del cuchillo: debe salir limpio, el centro apenas tembloroso.",
+      "Enfriar completo antes de refrigerar al menos 4 horas. Desmoldar pasando un cuchillo por los bordes."
+    ],
+    "notas": "Con leche Protein+ y 6-8 huevos por litro sale un flan bien proteico. El jarabe de alulosa se usa como topping/parte de la dulzura en vez de caramelo cocido, para no gastar de más ni desperdiciar producto."
+  },
+  {
+    "id": "quequito-galletas-avena-quinua-limon",
+    "titulo": "Galletas de avena, quinua y limón (sin harina blanca)",
+    "autoria": "quequito — abril/mayo 2026",
+    "ingredientes": [
+      "100 g avena molida", "38 g avena molida extra (reemplaza la harina blanca)",
+      "15-20 g quinua tostada (en sartén seca hasta que \"reviente\")",
+      "25 ml miel", "25 g alulosa en polvo", "35 g yogur natural (o ricotta)",
+      "1 huevo", "Ralladura de 1 limón + jugo de medio limón", "½ cda polvo de hornear"
+    ],
+    "pasos": [
+      "Tostar la avena y la quinua juntas en sartén seca, 2-5 min, hasta que doren y la quinua \"reviente\" — da sabor a nuez y textura crocante.",
+      "Mezclar la avena tostada, la avena molida extra, la quinua tostada y el polvo de hornear.",
+      "Batir el huevo con la miel, la alulosa, el yogur (o ricotta), la ralladura y el jugo de limón.",
+      "Unir ambas mezclas hasta formar una masa.",
+      "Formar 9 galletas y hornear a 180°C, 12-15 minutos."
+    ],
+    "notas": "~82 kcal y ~3,5g proteína por galleta (9 galletas). Escalable proporcionalmente si hay menos cantidad de avena/quinua disponible. La ricotta en vez de yogur da más cuerpo y menos acidez — el limón compensa. Existe variante de cacao: mismos ingredientes reemplazando el limón por 25g de cacao."
+  },
+  {
+    "id": "quequito-chocolate-crackle-cookies",
+    "titulo": "Chocolate crackle cookies (sin mantequilla)",
+    "autoria": "quequito — septiembre 2025",
+    "ingredientes": [
+      "60 g azúcar flor (impalpable), para rodar",
+      "180 g harina sin polvos",
+      "50 g cacao amargo en polvo",
+      "15 g polvo de hornear",
+      "100-110 g grasa: crema sólida de coco, o ghee, o mezcla ghee + aceite neutro (evitar aceite de oliva)",
+      "300 g azúcar granulada",
+      "100 g huevo (2 huevos medianos)"
+    ],
+    "pasos": [
+      "Horno a 180°C.",
+      "Batir la grasa elegida con el azúcar granulada hasta cremosa.",
+      "Incorporar los huevos uno a uno.",
+      "Tamizar juntos harina, cacao y polvo de hornear.",
+      "Integrar los secos a la mezcla húmeda.",
+      "Formar bolitas de 20g y rodar en azúcar flor.",
+      "Hornear 10-12 minutos — no más, para que el centro quede suave."
+    ],
+    "notas": "Rinde 36 galletas de 20g. Si la crema de coco no está en buen estado, mezcla de ghee + aceite neutro funciona igual de bien como reemplazo de mantequilla. El azúcar flor es lo que genera el efecto \"graquelado\" característico al craquelarse por fuera."
+  },
+  {
+    "id": "quequito-conchiglie-ricotta-espinaca",
+    "titulo": "Conchiglie rellenos de ricotta y espinaca al horno",
+    "autoria": "quequito — noviembre 2025",
+    "ingredientes": [
+      "Conchiglie grandes (pasta tipo concha)",
+      "Ricotta",
+      "Espinaca (escurrida si es congelada, o salteada brevemente si es fresca)",
+      "Sal y pimienta",
+      "Nuez moscada (opcional)",
+      "Parmesano rallado (opcional)",
+      "1 huevo (opcional, ayuda a ligar el relleno)",
+      "Passata di pomodoro",
+      "Mozzarella (opcional, para gratinar)",
+      "Aceite de oliva, para servir"
+    ],
+    "pasos": [
+      "Mezclar la ricotta con la espinaca, sal, pimienta, nuez moscada y parmesano. Agregar el huevo si se usa.",
+      "Cocer las conchas al dente, un par de minutos menos de lo indicado en el paquete — terminan de cocinarse en el horno. Escurrir y dejar entibiar.",
+      "Cubrir el fondo de una fuente de horno con una capa generosa de passata.",
+      "Rellenar cada concha con la mezcla de ricotta y espinaca, acomodarlas sobre la salsa.",
+      "Cubrir con más passata por encima. Agregar mozzarella en trozos si se usa.",
+      "Horno a 180°C, 20-25 minutos, hasta que burbujee y los bordes de la pasta doren ligeramente.",
+      "Servir con un chorrito de aceite de oliva."
+    ],
+    "notas": "Plato salado, no dulce — el único de la lista. Rinde según cuántas conchas se rellenen; ajustar cantidad de ricotta/espinaca y passata según el tamaño de la fuente."
+  },
+  {
+    "id": "quequito-pastelito-polenta",
+    "titulo": "Pastelito de polenta",
+    "autoria": "quequito — mayo 2026",
+    "ingredientes": [
+      "720 ml leche semidescremada",
+      "170 g polenta",
+      "1 huevo entero (~50 g) + 4 yemas (~72 g)",
+      "60 g ricotta",
+      "40 g miel maple sin azúcar",
+      "30 g miel de abeja",
+      "Alulosa en polvo, al gusto (para completar el dulzor)",
+      "Zeste de medio limón o naranja",
+      "Un toque de vainilla"
+    ],
+    "pasos": [
+      "Poner la leche en una olla con la miel maple, la miel de abeja y parte de la alulosa. Calentar a fuego medio hasta disolver los dulzores.",
+      "Agregar la polenta en forma de lluvia, revolviendo, y cocinar a fuego medio hasta que espese y esté bien cocida — lista cuando, al pasar la cuchara por el centro, la polenta tarda 2-3 segundos en volver a cerrarse.",
+      "Retirar del fuego. Agregar la ricotta, el zeste, la vainilla, el huevo entero y las yemas — fuera del fuego, para que los huevos no se cocinen de golpe.",
+      "Ajustar el dulzor final con alulosa en polvo si hace falta.",
+      "Verter en molde y hornear a baño María, 160°C, 40-45 minutos.",
+      "Enfriar antes de cortar."
+    ],
+    "notas": "En un molde de 30cm rinde 10-12 porciones (~117-140 kcal cada una). La alulosa en polvo tiende a apelmazarse en piedras con la humedad de Concón — guardarla en frasco hermético con unos granos de arroz adentro para evitar eso."
+  },
+  {
+    "id": "quequito-queque-naranja",
+    "titulo": "Queque de naranja con glaseado",
+    "autoria": "quequito — septiembre 2025",
+    "ingredientes": [
+      "200 g mantequilla a temperatura ambiente",
+      "200 g azúcar granulada",
+      "3 huevos grandes",
+      "250 g harina",
+      "2 cdtas polvo de hornear",
+      "½ cdta bicarbonato",
+      "120 ml leche",
+      "Ralladura de 2 naranjas",
+      "Una pizca de sal",
+      "Para el glaseado: 150 g azúcar glass + 3-4 cdas jugo de naranja fresco"
+    ],
+    "pasos": [
+      "Horno a 180°C. Engrasar un molde para queque.",
+      "Batir la mantequilla con el azúcar granulada hasta que esté cremosa y pálida, 3-4 minutos.",
+      "Agregar los huevos de uno en uno, batiendo bien después de cada uno.",
+      "Aparte, mezclar la harina, el polvo de hornear, el bicarbonato y la sal.",
+      "Incorporar los secos alternando con la leche, empezando y terminando con harina. Mezclar hasta apenas integrar.",
+      "Agregar toda la ralladura de naranja, mezclar suave.",
+      "Volcar en el molde y hornear 45-55 minutos, hasta que el palillo salga limpio.",
+      "Para el glaseado: mezclar el azúcar glass con el jugo de naranja hasta consistencia de verter.",
+      "Dejar enfriar antes de desmoldar y glasear."
+    ],
+    "notas": "Doble leudante (polvo de hornear + bicarbonato) para más volumen con tanta ralladura ácida. El glaseado se pone solo cuando el queque ya está frío."
+  }
+]
