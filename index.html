@@ -232,52 +232,17 @@
 
   <div id="rc-banner-slot"></div>
 
-  <details class="rc-add" id="rc-add">
-    <summary>Agregar receta</summary>
-    <div class="rc-form">
-      <div>
-        <label for="f-titulo">Nombre</label>
-        <input id="f-titulo" type="text" placeholder="ej: quequito de manzana verde con canela">
-      </div>
-      <div>
-        <label for="f-autoria">Con quién / cuándo (opcional)</label>
-        <input id="f-autoria" type="text" placeholder="ej: con después — agosto 2026">
-      </div>
-      <div>
-        <label for="f-ingredientes">Ingredientes</label>
-        <textarea id="f-ingredientes" rows="4" placeholder="uno por línea"></textarea>
-        <div class="rc-hint">Un ingrediente por línea.</div>
-      </div>
-      <div>
-        <label for="f-pasos">Preparación</label>
-        <textarea id="f-pasos" rows="5" placeholder="un paso por línea"></textarea>
-        <div class="rc-hint">Un paso por línea, en orden.</div>
-      </div>
-      <div>
-        <label for="f-notas">Notas (opcional)</label>
-        <textarea id="f-notas" rows="2" placeholder="cómo salió, qué mejorar la próxima vez..."></textarea>
-      </div>
-      <button class="rc-save" id="rc-save">Guardar receta</button>
-    </div>
-  </details>
-
   <div id="rc-status"></div>
   <ul class="rc-list" id="rc-list"></ul>
 </div>
 
 <script>
 (function(){
-  const KEY = 'recetario';
   const SEEDS_URL = './recetas.json';
-
-  let recetas = [];
-  let storageOk = true;
-  let connectionKnown = true;
 
   const listEl = document.getElementById('rc-list');
   const statusEl = document.getElementById('rc-status');
   const countEl = document.getElementById('rc-count');
-  const bannerSlot = document.getElementById('rc-banner-slot');
 
   function escapeHtml(s){
     return String(s).replace(/[&<>"']/g, c => ({
@@ -285,89 +250,22 @@
     }[c]));
   }
 
-  async function sleep(ms){ return new Promise(r => setTimeout(r, ms)); }
-
-  async function withRetry(fn, tries){
-    tries = tries || 3;
-    let lastErr;
-    for(let i = 0; i < tries; i++){
-      try{
-        return await fn();
-      }catch(e){
-        lastErr = e;
-        if(i < tries - 1) await sleep(350 * (i + 1));
-      }
-    }
-    throw lastErr;
-  }
-
-  async function loadSeeds(){
-    try{
-      const r = await fetch(SEEDS_URL);
-      if(!r.ok) throw new Error('recetas.json no encontrado (' + r.status + ')');
-      return await r.json();
-    }catch(e){
-      console.error('recetario: no se pudo cargar recetas.json', e);
-      return [];
-    }
-  }
-
-  async function keyExists(){
-    try{
-      const r = await withRetry(() => window.storage.list(undefined, false));
-      connectionKnown = true;
-      return !!(r && r.keys && r.keys.indexOf(KEY) !== -1);
-    }catch(e){
-      connectionKnown = false;
-      return null;
-    }
-  }
-
-  async function safeGet(){
-    try{
-      const r = await withRetry(() => window.storage.get(KEY, false));
-      connectionKnown = true;
-      return { ok: true, value: r ? r.value : null };
-    }catch(e){
-      console.error('recetario: fallo al leer', e);
-      return { ok: false, error: e };
-    }
-  }
-
-  async function safeSet(value){
-    try{
-      await withRetry(() => window.storage.set(KEY, value, false));
-      connectionKnown = true;
-      return true;
-    }catch(e){
-      console.error('recetario: fallo al guardar', e);
-      return false;
-    }
-  }
-
-  function showBanner(html){
-    bannerSlot.innerHTML = '<div class="rc-banner">' + html + '</div>';
-  }
-  function clearBanner(){ bannerSlot.innerHTML = ''; }
-
-  function renderAll(){
+  function renderAll(recetas){
     countEl.textContent = recetas.length
       ? recetas.length + (recetas.length === 1 ? ' receta guardada' : ' recetas guardadas')
       : '';
 
     if(!recetas.length){
-      listEl.innerHTML = '<li class="rc-empty">Todavía no hay recetas. Agrega la primera arriba.</li>';
+      listEl.innerHTML = '<li class="rc-empty">Todavía no hay recetas.</li>';
       return;
     }
 
     listEl.innerHTML = recetas.map(r => `
       <li>
-        <details class="rc-card ${r._unsaved ? 'rc-unsaved' : ''}">
+        <details class="rc-card">
           <summary>
             <span class="rc-card-title">${escapeHtml(r.titulo)}</span>
-            <span class="rc-card-meta ${r._unsaved ? 'rc-flag' : ''}">${
-              r._unsaved ? 'sin guardar' : escapeHtml(r.autoria || '')
-            }</span>
+            <span class="rc-card-meta">${escapeHtml(r.autoria || '')}</span>
           </summary>
           <div class="rc-card-body">
             ${r.ingredientes && r.ingredientes.length ? `
@@ -379,154 +277,25 @@
               <ol>${r.pasos.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ol>
             ` : ''}
             ${r.notas ? `<h3>Notas</h3><p class="rc-notes">${escapeHtml(r.notas)}</p>` : ''}
-            <button class="rc-delete" data-id="${escapeHtml(r.id)}">eliminar receta</button>
           </div>
         </details>
       </li>
     `).join('');
-
-    listEl.querySelectorAll('.rc-delete').forEach(btn => {
-      btn.addEventListener('click', async (e) => {
-        e.preventDefault();
-        if(!confirm('¿Eliminar esta receta?')) return;
-        const id = btn.getAttribute('data-id');
-        recetas = recetas.filter(r => r.id !== id);
-        renderAll();
-        const wrote = await safeSet(JSON.stringify(recetas.map(stripFlags)));
-        if(!wrote) flagLastAsUnsaved();
-      });
-    });
-  }
-
-  function stripFlags(r){
-    const copy = Object.assign({}, r);
-    delete copy._unsaved;
-    return copy;
-  }
-
-  function flagLastAsUnsaved(){
-    storageOk = false;
-    showBanner(
-      '<strong>No se pudo guardar el último cambio.</strong> Lo estás viendo igual en esta sesión, ' +
-      'pero si cierras el chat podría perderse. Copia el texto por si acaso, y prueba ' +
-      '<button id="rc-retry">reintentar guardar</button>.'
-    );
-    document.getElementById('rc-retry').addEventListener('click', retrySave);
-  }
-
-  async function retrySave(){
-    const wrote = await safeSet(JSON.stringify(recetas.map(stripFlags)));
-    if(wrote){
-      storageOk = true;
-      recetas.forEach(r => delete r._unsaved);
-      clearBanner();
-      renderAll();
-    }else{
-      showBanner('Sigue sin guardar. Puede ser algo temporal del lado de Claude — intenta de nuevo en un rato.');
-    }
   }
 
   async function init(){
     statusEl.innerHTML = '<div class="rc-loading">Abriendo el recetario…</div>';
-    clearBanner();
-
-    const seeds = await loadSeeds();
-    const exists = await keyExists();
-
-    if(exists === true){
-      const got = await safeGet();
-      if(got.ok){
-        try{
-          recetas = JSON.parse(got.value) || [];
-        }catch(e){
-          recetas = [];
-        }
-        // fusionar semillas (recetas.json) que aún no estén (por id) — nunca
-        // pisa, nunca duplica, solo agrega lo que falte.
-        const idsExistentes = new Set(recetas.map(r => r.id));
-        const faltantes = seeds.filter(s => !idsExistentes.has(s.id));
-        if(faltantes.length){
-          recetas = [...faltantes, ...recetas];
-          await safeSet(JSON.stringify(recetas.map(stripFlags)));
-        }
-        storageOk = true;
-      }else{
-        statusEl.innerHTML = '';
-        showBanner(
-          '<strong>Tus recetas guardadas existen, pero no pude leerlas ahora mismo.</strong> ' +
-          'No se tocó nada. <button id="rc-retry-load">reintentar</button>'
-        );
-        document.getElementById('rc-retry-load').addEventListener('click', init);
-        listEl.innerHTML = '';
-        return;
-      }
-    }else if(exists === false){
-      recetas = seeds;
-      const wrote = await safeSet(JSON.stringify(recetas));
-      storageOk = wrote;
-      if(!wrote){
-        showBanner(
-          'No se pudo guardar todavía en el almacenamiento — estás viendo el recetario en modo temporal. ' +
-          '<button id="rc-retry-seed">reintentar</button>'
-        );
-      }
-    }else{
-      recetas = seeds;
-      storageOk = false;
-      connectionKnown = false;
-      showBanner(
-        '<strong>No pude conectar con el almacenamiento guardado.</strong> Esto que ves es temporal — ' +
-        'agrega recetas si quieres, pero cópialas aparte por si acaso. ' +
-        '<button id="rc-retry-conn">reintentar conexión</button>'
-      );
+    try{
+      const r = await fetch(SEEDS_URL);
+      if(!r.ok) throw new Error('recetas.json no encontrado (' + r.status + ')');
+      const recetas = await r.json();
+      statusEl.innerHTML = '';
+      renderAll(recetas);
+    }catch(e){
+      console.error('recetario: no se pudo cargar recetas.json', e);
+      statusEl.innerHTML = '<div class="rc-loading">No se pudo cargar recetas.json — revisa que el archivo esté junto a este index.html.</div>';
     }
-
-    statusEl.innerHTML = '';
-    renderAll();
-
-    const retrySeed = document.getElementById('rc-retry-seed');
-    if(retrySeed) retrySeed.addEventListener('click', init);
-    const retryConn = document.getElementById('rc-retry-conn');
-    if(retryConn) retryConn.addEventListener('click', init);
   }
-
-  function linesFrom(text){
-    return text.split('\n').map(s => s.trim()).filter(Boolean);
-  }
-
-  document.getElementById('rc-save').addEventListener('click', async () => {
-    const btn = document.getElementById('rc-save');
-    const titulo = document.getElementById('f-titulo').value.trim();
-    if(!titulo){ document.getElementById('f-titulo').focus(); return; }
-
-    const nueva = {
-      id: 'r-' + Date.now(),
-      titulo,
-      autoria: document.getElementById('f-autoria').value.trim(),
-      ingredientes: linesFrom(document.getElementById('f-ingredientes').value),
-      pasos: linesFrom(document.getElementById('f-pasos').value),
-      notas: document.getElementById('f-notas').value.trim()
-    };
-
-    btn.disabled = true;
-    recetas = [nueva, ...recetas];
-    renderAll();
-    const wrote = await safeSet(JSON.stringify(recetas.map(stripFlags)));
-    btn.disabled = false;
-
-    if(!wrote){
-      nueva._unsaved = true;
-      renderAll();
-      flagLastAsUnsaved();
-    }else{
-      clearBanner();
-    }
-
-    ['f-titulo','f-autoria','f-ingredientes','f-pasos','f-notas'].forEach(id => {
-      document.getElementById(id).value = '';
-    });
-    document.getElementById('rc-add').removeAttribute('open');
-  });
 
   init();
 })();
