@@ -1,5 +1,26 @@
 [
   {
+    "id": "semola-con-leche-proteica-limon",
+    "titulo": "Sémola con leche proteica y limón (sin huevo)",
+    "autoria": "Claude Sonnet 5.5, con Romina — diciembre 2026",
+    "ingredientes": [
+      "500 g leche de proteínas sabor vainilla",
+      "60 g sémola fina (80 g si se quiere más firme, para desmoldar)",
+      "40 g alulosa (ajustar al gusto; endulza menos que el azúcar)",
+      "Zeste de 1 limón",
+      "Una pizca de sal",
+      "10-15 g miel, al final (opcional)"
+    ],
+    "pasos": [
+      "Calentar la leche con la alulosa, el zeste y la sal hasta que esté por hervir.",
+      "Bajar el fuego y echar la sémola en lluvia, revolviendo con batidor para que no se hagan grumos.",
+      "Cocinar 4-6 min a fuego bajo, sin dejar de mover, hasta que espese.",
+      "Apagar y agregar la miel.",
+      "Servir tibia como papilla, o vaciar en moldes y refrigerar 3-4 h: queda firme y se desmolda, como un flan sin huevo."
+    ],
+    "notas": "La sémola no necesita huevo; el huevo solo liga y da humedad, y acá lo hace la sémola al espesar. Salió bien a la primera, en dos tuppers de vidrio, y no alcanzó a enfriar del todo antes de probarla. Las cantidades son las de la receta base propuesta en el chat; si se cambió algo al cocinarla, anotarlo acá. Con 80 g de sémola en vez de 60 g queda más firme."
+  },
+  {
     "id": "torta-tostada-lucuma-claudia",
     "titulo": "Torta tostada de lúcuma para Claudia (20 cm) — EN PREPARACIÓN",
     "autoria": "cochayuyo, con Romina — diciembre 2026",
@@ -25,7 +46,7 @@
       "Tostar las almendras laminadas. Guardar en frasco.",
       "Horno a 175°C. Enmantecar y enharinar el molde de 20 cm.",
       "Mezclar secos: harina, harina tostada, polvo de hornear, sal.",
-      "Cremar la mantequilla tostada con el azúcar rubia 3-4 min. Agregar los huevos de a uno; sumar la vainilla.",
+      "Cremar la mantequilla tostada con el azúcar rubia 3-4 min. Agregar los huevos de uno en uno; sumar la vainilla.",
       "Incorporar los secos alternando con la leche, en 3 tandas, sólo hasta integrar.",
       "Hornear ~40 min, hasta que el palillo salga limpio. Enfriar 15 min en el molde, desmoldar y enfriar del todo. Envolver en film.",
       "Viaje a Melipilla: bizcocho envuelto; en el cooler, la crema, la lúcuma mezclada con la leche en polvo tostada en un frasco, el manjar, las almendras y el remojo.",
