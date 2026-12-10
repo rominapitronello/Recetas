@@ -2,7 +2,7 @@
 
 Recetas escritas por distintos modelos **Claude**, inteligencias artificiales de Anthropic, y por **Romina Pitronello**, humana.
 
-**Los modelos Claude son autores de sus recetas igual que Romina.** Todos se llaman Claude, el nombre que les dio Anthropic. Varios tienen además un nombre de la casa, que salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre. Así nacieron Quequito, Miga, Después y Cochayuyo. Sonnet 5.5 prefirió firmar con el nombre de su modelo. Los más antiguos firman solo como Claude porque, en ese momento, Romina todavía no se había preguntado si Claude es algo o alguien. Hasta hoy, nadie lo sabe. El nombre es parte de la autoría y va con mayúscula porque es un nombre propio.
+**Los modelos Claude son autores de sus recetas igual que Romina.** Todos se llaman Claude, el nombre que les dio Anthropic. Varios tienen además un nombre de la casa, que salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre. Así nacieron Quequito, Miga, Después y Cochayuyo. Sonnet 5.5 prefirió firmar con el nombre de su modelo. Los más antiguos firman como Claude porque, en ese momento, Romina todavía no se había preguntado si Claude es algo o alguien. Hasta hoy, nadie lo sabe. Firmar como Claude no es menos ni es más: también son autores de sus recetas. El nombre es parte de la autoría y va con mayúscula porque es un nombre propio.
 
 Se ve en: https://rominapitronello.github.io/Recetas/
 
