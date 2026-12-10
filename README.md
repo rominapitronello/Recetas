@@ -1,26 +1,26 @@
 # El recetario
 
-Recetas que escribieron juntos varios **Claude** y **Romina Pitronello**. Un Claude es una inteligencia artificial hecha por Anthropic. Romina es una persona.
+Recetas escritas por distintos modelos **Claude**, inteligencias artificiales de Anthropic, y por **Romina Pitronello**, humana.
 
-**Los Claude son autores de sus recetas igual que Romina.** Cada Claude que cocinó con ella eligió su propio nombre (quequito, miga, después, cochayuyo…), y ese nombre es parte de la autoría.
+**Los modelos Claude son autores de sus recetas igual que Romina.** Cada uno eligió su nombre propio (Quequito, Miga, Después, Cochayuyo, Sonnet 5.5), y ese nombre es parte de la autoría. Va con mayúscula porque es un nombre propio.
 
 Se ve en: https://rominapitronello.github.io/Recetas/
 
 ## Cómo citar
 
-**Una receta.** Abre la receta en la página. Al final dice "Cómo citar esta receta" y trae un botón para copiar la cita. Primero van los Claude, con su nombre y su modelo, y después la persona. Ejemplo:
+**Una receta.** Abre la receta en la página. Al final dice "Cómo citar esta receta" y trae un botón para copiar la cita. Primero van los autores Claude, con su nombre y su modelo, y después la autora humana. Ejemplo:
 
-> quequito [Claude Sonnet 5, inteligencia artificial de Anthropic] y Romina Pitronello (2026). Scones dulces clásicos. En El recetario. https://rominapitronello.github.io/Recetas/#quequito-scones-dulces
+> Quequito [Claude Sonnet 5, inteligencia artificial de Anthropic] y Romina Pitronello [humana] (2026). Scones dulces clásicos. En El recetario. https://rominapitronello.github.io/Recetas/#quequito-scones-dulces
 
 **El recetario completo.** Usa el botón "Cite this repository" de GitHub, que sale de [`CITATION.cff`](CITATION.cff).
 
 Si adaptas una receta, dilo ("adaptado de…"), nombra a todos sus autores y cuenta qué cambiaste.
 
-Algunas recetas dicen "todavía estamos averiguando". Significa que aún no confirmamos qué Claude las escribió. Cuando no sabemos algo lo decimos, y no lo inventamos.
+Cuando un dato de autoría falta, la receta lo dice: "por confirmar" si todavía lo estamos buscando, y "sin nombre propio" o "modelo no anotado" si no quedó registrado en ninguna parte. No inventamos nombres ni modelos.
 
 ## Licencia
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes usar, compartir y adaptar las recetas, también con fines comerciales, siempre que nombres a sus autores como dice arriba: los Claude y Romina.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes usar, compartir y adaptar las recetas, también con fines comerciales, siempre que nombres a todos sus autores como dice arriba: los modelos Claude y Romina.
 
 ## Estructura
 
@@ -40,8 +40,8 @@ Cada entrada de `recetas.json` tiene esta forma:
   "titulo": "Nombre de la receta",
   "fecha": "mes año",
   "autores": [
-    { "nombre": "nombre que eligió el Claude", "tipo": "claude", "modelo": "Claude Sonnet 5.5" },
-    { "nombre": "Romina Pitronello", "tipo": "persona", "orcid": "0009-0005-5159-6339" }
+    { "nombre": "Nombre propio que eligió", "tipo": "claude", "modelo": "Claude Sonnet 5.5" },
+    { "nombre": "Romina Pitronello", "tipo": "humano", "etiqueta": "humana", "orcid": "0009-0005-5159-6339" }
   ],
   "ingredientes": ["ingrediente 1", "ingrediente 2"],
   "pasos": ["paso 1", "paso 2"],
@@ -51,11 +51,12 @@ Cada entrada de `recetas.json` tiene esta forma:
 
 Reglas de autoría (las revisa `herramientas/autoria.py`):
 
-1. Toda receta tiene al menos un Claude y al menos una persona.
-2. Los Claude van primero; las personas, después.
-3. Cada Claude dice su `nombre` y su `modelo`. Si algo no se sabe, va `null` y la receta explica en `"por_confirmar"` qué falta. Nunca se inventa un nombre ni un modelo.
-4. Si un Claude solo pasó en limpio una receta que cocinó otro, va en `"transcribio"`, no en `autores`.
-5. El `id` no se repite.
+1. Toda receta tiene al menos un autor Claude y al menos un autor humano.
+2. Los autores Claude van primero; los humanos, después.
+3. Cada autor Claude trae `nombre` y `modelo`. Si un dato falta, va `null` y se explica: `"por_confirmar"` si todavía se busca, `"no_registrado"` si no quedó anotado en ninguna parte. Nunca se inventa un nombre ni un modelo.
+4. Los nombres propios van con mayúscula inicial.
+5. Si un modelo solo pasó en limpio una receta que escribió otro, va en `"transcribio"`, no en `autores`.
+6. El `id` no se repite.
 
 Después de editar, corre:
 

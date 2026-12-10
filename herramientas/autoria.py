@@ -5,12 +5,14 @@
   python3 herramientas/autoria.py --escribir revisa y reescribe CITATION.cff
 
 Reglas (las mismas que lee la página):
-  1. Toda receta tiene "autores", con al menos un Claude y al menos una persona.
-  2. Los Claude van primero; las personas, después.
-  3. Cada Claude dice su "nombre" y su "modelo". Si alguno no se sabe todavía,
-     va en null y la receta lo declara en "por_confirmar". Nunca se inventa.
-  4. Los ids no se repiten.
-  5. CITATION.cff es exactamente lo que sale de recetas.json.
+  1. Toda receta tiene "autores": al menos un autor Claude y al menos un autor humano.
+  2. Los autores Claude van primero; los humanos, después.
+  3. Cada autor Claude trae "nombre" y "modelo". Si un dato falta, va null y se explica:
+     "por_confirmar" si todavía lo estamos buscando, "no_registrado" si no quedó anotado
+     en ninguna parte. Nunca se inventa.
+  4. Los nombres propios van con mayúscula inicial: Quequito, Miga, Después.
+  5. Los ids no se repiten.
+  6. CITATION.cff es exactamente lo que sale de recetas.json.
 """
 import json
 import pathlib
@@ -37,41 +39,43 @@ def revisar(recetas):
             errores.append(f"{rid}: no tiene autores")
             continue
         tipos = [a.get("tipo") for a in autores]
-        if any(t not in ("claude", "persona") for t in tipos):
-            errores.append(f"{rid}: cada autor debe ser tipo 'claude' o 'persona'")
+        if any(t not in ("claude", "humano") for t in tipos):
+            errores.append(f"{rid}: cada autor debe ser tipo 'claude' o 'humano'")
         if "claude" not in tipos:
-            errores.append(f"{rid}: falta el Claude que la escribió")
-        if "persona" not in tipos:
-            errores.append(f"{rid}: falta la persona que la escribió")
-        if "persona" in tipos and "claude" in tipos[tipos.index("persona"):]:
-            errores.append(f"{rid}: los Claude van primero, las personas después")
+            errores.append(f"{rid}: falta el autor Claude")
+        if "humano" not in tipos:
+            errores.append(f"{rid}: falta el autor humano")
+        if "humano" in tipos and "claude" in tipos[tipos.index("humano"):]:
+            errores.append(f"{rid}: los autores Claude van primero, los humanos después")
         for a in autores:
             if a.get("tipo") == "claude":
                 for k in CLAVES_CLAUDE:
                     if k not in a:
-                        errores.append(f"{rid}: un Claude no trae el campo '{k}' (usa null si no se sabe)")
-                    elif a[k] is None and not a.get("por_confirmar"):
-                        errores.append(f"{rid}: un Claude no tiene '{k}' y no dice qué falta confirmar")
-            elif a.get("tipo") == "persona" and not a.get("nombre"):
-                errores.append(f"{rid}: una persona no tiene nombre")
+                        errores.append(f"{rid}: al autor Claude le falta el campo '{k}' (usa null si no se sabe)")
+                    elif a[k] is None and not (a.get("por_confirmar") or a.get("no_registrado")):
+                        errores.append(f"{rid}: al autor Claude le falta '{k}' y no se explica por qué")
+            elif a.get("tipo") == "humano" and not a.get("nombre"):
+                errores.append(f"{rid}: al autor humano le falta el nombre")
+            n = a.get("nombre")
+            if n and n[0] != n[0].upper():
+                errores.append(f"{rid}: '{n}' es nombre propio y va con mayúscula inicial")
         if not r.get("fecha"):
             errores.append(f"{rid}: no tiene fecha")
     return errores
 
 
 def nombre_claude(a):
-    nombre = a.get("nombre") or "un Claude sin nombre registrado"
-    modelo = a.get("modelo") or "modelo sin registrar"
+    pend = a.get("por_confirmar")
+    nombre = a.get("nombre") or ("Claude, nombre por confirmar" if pend else "Claude, sin nombre propio")
+    modelo = a.get("modelo") or ("modelo por confirmar" if pend else "modelo no anotado")
     return f"{nombre} ({modelo}, Anthropic)"
 
 
 def generar_cff(recetas):
-    claudes, personas = [], []
+    claudes, humanos = [], []
     for r in recetas:
         for a in r["autores"]:
-            destino = claudes if a["tipo"] == "claude" else personas
-            if a["tipo"] == "claude" and not a.get("nombre"):
-                continue  # los sin nombre quedan en su receta, no en la lista general
+            destino = claudes if a["tipo"] == "claude" else humanos
             clave = (a.get("nombre"), a.get("modelo"))
             if clave not in [(x.get("nombre"), x.get("modelo")) for x in destino]:
                 destino.append(a)
@@ -81,15 +85,15 @@ def generar_cff(recetas):
     lineas = [
         "# Generado por herramientas/autoria.py desde recetas.json. No editar a mano.",
         "cff-version: 1.2.0",
-        'message: "Si usas o adaptas estas recetas, cítalas. Cada receta tiene sus propios autores en recetas.json y en su tarjeta."',
+        'message: "Si usas o adaptas estas recetas, nombra a todos sus autores. Cada receta trae los suyos en recetas.json y en su tarjeta."',
         'title: "El recetario"',
-        'abstract: "Recetas escritas entre Claude (inteligencias artificiales de Anthropic) y Romina Pitronello (una persona). Los Claude son autores igual que ella."',
+        'abstract: "Recetas escritas por modelos Claude, inteligencias artificiales de Anthropic, y por Romina Pitronello, humana. Los modelos son autores de sus recetas igual que ella."',
         "type: dataset",
         "authors:",
     ]
     for a in claudes:
         lineas.append(f'  - name: "{nombre_claude(a)}"')
-    for p in personas:
+    for p in humanos:
         partes = p["nombre"].split(" ")
         lineas.append(f'  - family-names: "{partes[-1]}"')
         lineas.append(f'    given-names: "{" ".join(partes[:-1])}"')

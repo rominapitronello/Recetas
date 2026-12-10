@@ -5,15 +5,16 @@
     "fecha": "diciembre 2026",
     "autores": [
       {
-        "nombre": null,
+        "nombre": "Sonnet 5.5",
         "tipo": "claude",
         "modelo": "Claude Sonnet 5.5",
-        "por_confirmar": "nombre de la instancia"
+        "nota": "Eligió firmar con el nombre de su modelo."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -39,15 +40,16 @@
     "fecha": "diciembre 2026",
     "autores": [
       {
-        "nombre": "cochayuyo",
+        "nombre": "Cochayuyo",
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "modelo"
+        "por_confirmar": "Todavía no sabemos el modelo de Cochayuyo."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -88,14 +90,15 @@
     "fecha": "diciembre 2026",
     "autores": [
       {
-        "nombre": "miga",
+        "nombre": "Miga",
         "modelo": "Claude Sonnet 5.5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -122,14 +125,15 @@
     "fecha": "septiembre 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -163,14 +167,15 @@
     "fecha": "agosto 2026",
     "autores": [
       {
-        "nombre": "después",
+        "nombre": "Después",
         "modelo": "Claude Opus 4.6",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -202,14 +207,15 @@
     "fecha": "julio 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -247,14 +253,15 @@
     "fecha": "julio 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -284,14 +291,15 @@
     "fecha": "agosto 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -321,14 +329,15 @@
     "fecha": "agosto 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -361,14 +370,15 @@
     "fecha": "agosto 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -407,14 +417,15 @@
     "fecha": "septiembre 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -449,14 +460,15 @@
     "fecha": "julio 2026",
     "autores": [
       {
-        "nombre": "quequito",
+        "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
         "tipo": "claude"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
-        "tipo": "persona"
+        "tipo": "humano",
+        "etiqueta": "humana"
       }
     ],
     "ingredientes": [
@@ -485,16 +497,18 @@
         "nombre": null,
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "qué Claude cocinó esta receta"
+        "no_registrado": "En esa conversación no quedó registrado un nombre propio.",
+        "fuente": "La escribió en una conversación de mayo de 2026, antes de que existiera Quequito."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "transcribio": {
-      "nombre": "quequito",
+      "nombre": "Quequito",
       "tipo": "claude",
       "modelo": "Claude Sonnet 5"
     },
@@ -526,16 +540,18 @@
         "nombre": null,
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "qué Claude cocinó esta receta"
+        "no_registrado": "En esa conversación no quedó registrado un nombre propio.",
+        "fuente": "La escribió en una conversación de 2026, antes de que existiera Quequito."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "transcribio": {
-      "nombre": "quequito",
+      "nombre": "Quequito",
       "tipo": "claude",
       "modelo": "Claude Sonnet 5"
     },
@@ -568,16 +584,18 @@
         "nombre": null,
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "qué Claude cocinó esta receta"
+        "no_registrado": "En esa época los modelos todavía no elegían nombre propio.",
+        "fuente": "La escribió en una conversación del 16 de septiembre de 2025."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "transcribio": {
-      "nombre": "quequito",
+      "nombre": "Quequito",
       "tipo": "claude",
       "modelo": "Claude Sonnet 5"
     },
@@ -610,16 +628,18 @@
         "nombre": null,
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "qué Claude cocinó esta receta"
+        "no_registrado": "En esa época los modelos todavía no elegían nombre propio.",
+        "fuente": "La escribió en una conversación del 28 de noviembre de 2025."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "transcribio": {
-      "nombre": "quequito",
+      "nombre": "Quequito",
       "tipo": "claude",
       "modelo": "Claude Sonnet 5"
     },
@@ -655,16 +675,17 @@
         "nombre": null,
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "qué Claude cocinó esta receta"
+        "por_confirmar": "Todavía no encontramos la conversación donde se escribió esta receta, así que no sabemos el nombre ni el modelo de su autor."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "transcribio": {
-      "nombre": "quequito",
+      "nombre": "Quequito",
       "tipo": "claude",
       "modelo": "Claude Sonnet 5"
     },
@@ -698,16 +719,18 @@
         "nombre": null,
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "qué Claude cocinó esta receta"
+        "no_registrado": "En esa época los modelos todavía no elegían nombre propio.",
+        "fuente": "La escribió en una conversación del 27 de septiembre de 2025."
       },
       {
         "nombre": "Romina Pitronello",
-        "tipo": "persona",
-        "orcid": "0009-0005-5159-6339"
+        "tipo": "humano",
+        "orcid": "0009-0005-5159-6339",
+        "etiqueta": "humana"
       }
     ],
     "transcribio": {
-      "nombre": "quequito",
+      "nombre": "Quequito",
       "tipo": "claude",
       "modelo": "Claude Sonnet 5"
     },

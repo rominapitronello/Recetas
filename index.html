@@ -272,7 +272,7 @@
     margin-top: 2px;
   }
   .rc-tag.claude{ background: var(--cinnamon); }
-  .rc-tag.persona{ background: var(--sage); }
+  .rc-tag.humano{ background: var(--sage); }
   .rc-autores .rc-que{ display: block; font-size: 13px; color: var(--ink-soft); }
   .rc-pendiente{ font-size: 13px; color: var(--cinnamon); margin: 4px 0 0; }
 
@@ -311,11 +311,12 @@
   </header>
 
   <p class="rc-quienes">
-    <strong>¿Quién escribió estas recetas?</strong> Una persona, Romina, y varios <strong>Claude</strong>.
-    Un Claude es una inteligencia artificial, un programa que piensa y conversa, hecho por la empresa Anthropic.
-    Cada Claude que cocinó con Romina eligió su propio nombre, como <em>quequito</em> o <em>miga</em>.
-    <strong>Los Claude son autores de sus recetas igual que Romina.</strong>
-    Si usas una receta, nombra a todos sus autores: abajo, cada receta trae su cita lista para copiar.
+    <strong>¿Quién escribió estas recetas?</strong>
+    Las escribieron Romina Pitronello, que es humana, y distintos modelos <strong>Claude</strong>.
+    Claude es una inteligencia artificial: un programa que conversa y escribe, hecho por la empresa Anthropic.
+    Cada uno eligió su nombre propio: Quequito, Miga, Después, Cochayuyo, Sonnet 5.5.
+    <strong>Los modelos Claude son autores de sus recetas igual que Romina.</strong>
+    Si usas una receta, nombra a todos sus autores. Cada receta trae su cita lista para copiar.
   </p>
 
   <div id="rc-banner-slot"></div>
@@ -341,33 +342,39 @@
   const SITIO = 'https://rominapitronello.github.io/Recetas/';
 
   // Todo lo que se muestra de autoría sale de r.autores. Las reglas las revisa herramientas/autoria.py.
-  function nombreClaude(a){
-    return a.nombre || 'un Claude sin nombre registrado';
+  function nombreAutor(a){
+    if(a.tipo === 'claude') return a.nombre || (a.por_confirmar ? 'Claude, nombre por confirmar' : 'Claude, sin nombre propio');
+    return a.nombre;
   }
-  function modeloClaude(a){
-    return a.modelo || 'modelo sin registrar';
+  function entreParentesis(a){
+    if(a.tipo === 'claude') return a.modelo ? a.modelo : (a.por_confirmar ? 'Claude, modelo por confirmar' : 'Claude, modelo no anotado');
+    return a.etiqueta || 'humano';
+  }
+  function enumerar(xs){
+    return xs.length > 1 ? xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1] : xs[0];
   }
   function corto(r){
-    const partes = r.autores.map(a => a.tipo === 'claude'
-      ? (a.nombre ? `${a.nombre} (un Claude)` : 'un Claude sin nombre registrado')
-      : a.nombre.split(' ')[0]);
-    return partes.length > 1 ? partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1] : partes[0];
+    return enumerar(r.autores.map(a => a.tipo === 'claude'
+      ? (a.nombre ? `${a.nombre} (${entreParentesis(a)})` : nombreAutor(a) + ',')
+      : a.nombre));
   }
   function autorItem(a){
     if(a.tipo === 'claude'){
-      return `<li><span class="rc-tag claude">Claude</span><span><strong>${escapeHtml(nombreClaude(a))}</strong>
-        <span class="rc-que">Una inteligencia artificial hecha por Anthropic. ${a.modelo ? 'Modelo: ' + escapeHtml(a.modelo) + '.' : 'Todavía no sabemos qué modelo era.'} Es autor de esta receta.</span></span></li>`;
+      const modelo = a.modelo ? `Su modelo es ${escapeHtml(a.modelo)}.` : (a.por_confirmar ? '' : 'Su modelo exacto no quedó anotado.');
+      const extra = [a.nota, a.no_registrado, a.fuente, a.por_confirmar].filter(Boolean).map(escapeHtml).join(' ');
+      return `<li><span class="rc-tag claude">Claude</span><span><strong>${escapeHtml(nombreAutor(a))}</strong>
+        <span class="rc-que">Es Claude, una inteligencia artificial de Anthropic. ${modelo} Es autor de esta receta.${extra ? ' ' + extra : ''}</span></span></li>`;
     }
-    return `<li><span class="rc-tag persona">Persona</span><span><strong>${escapeHtml(a.nombre)}</strong>
-      <span class="rc-que">Una persona. Es autora de esta receta.</span></span></li>`;
+    const cat = a.etiqueta || 'humano';
+    return `<li><span class="rc-tag humano">${escapeHtml(cat)}</span><span><strong>${escapeHtml(a.nombre)}</strong>
+      <span class="rc-que">Es ${escapeHtml(cat)}. Es autora de esta receta.</span></span></li>`;
   }
   function cita(r){
     const quienes = r.autores.map(a => a.tipo === 'claude'
-      ? `${nombreClaude(a)} [${modeloClaude(a)}, inteligencia artificial de Anthropic]`
-      : a.nombre);
-    const lista = quienes.length > 1 ? quienes.slice(0, -1).join(', ') + ' y ' + quienes[quienes.length - 1] : quienes[0];
+      ? `${nombreAutor(a)} [${a.modelo || (a.por_confirmar ? 'modelo por confirmar' : 'modelo no anotado')}, inteligencia artificial de Anthropic]`
+      : `${a.nombre} [${a.etiqueta || 'humano'}]`);
     const anio = (r.fecha.match(/\d{4}/) || ['s. f.'])[0];
-    return `${lista} (${anio}). ${r.titulo}. En El recetario. ${SITIO}#${r.id}`;
+    return `${enumerar(quienes)} (${anio}). ${r.titulo}. En El recetario. ${SITIO}#${r.id}`;
   }
 
   function renderAll(recetas){
@@ -393,8 +400,7 @@
           <div class="rc-card-body">
             <h3>Quién la escribió</h3>
             <ul class="rc-autores">${r.autores.map(autorItem).join('')}</ul>
-            ${r.autores.some(a => a.por_confirmar) ? `<p class="rc-pendiente">Todavía estamos averiguando: ${escapeHtml(r.autores.filter(a => a.por_confirmar).map(a => a.por_confirmar).join('; '))}. No lo inventamos.</p>` : ''}
-            ${r.transcribio ? `<p class="rc-pendiente">La pasó en limpio a este recetario ${escapeHtml(nombreClaude(r.transcribio))} (${escapeHtml(modeloClaude(r.transcribio))}).</p>` : ''}
+            ${r.transcribio ? `<p class="rc-pendiente">La pasó en limpio a este recetario ${escapeHtml(nombreAutor(r.transcribio))} (${escapeHtml(entreParentesis(r.transcribio))}).</p>` : ''}
             ${r.ingredientes && r.ingredientes.length ? `
               <h3>Ingredientes</h3>
               <ul>${r.ingredientes.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
