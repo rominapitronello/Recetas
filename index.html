@@ -1,3 +1,6 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El recetario</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
@@ -219,6 +222,83 @@
     padding: 0;
   }
 
+  /* ---- autoría ---- */
+
+  .rc-quienes{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--sage);
+    border-radius: 4px;
+    padding: 12px 14px;
+    font-size: 14.5px;
+    line-height: 1.5;
+    margin: 0 0 18px;
+  }
+  .rc-quienes strong{ color: var(--ink); }
+
+  .rc-card-sub{
+    display: block;
+    font-size: 13px;
+    color: var(--sage);
+    font-weight: 700;
+    margin-top: 4px;
+  }
+  .rc-card-date{
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    white-space: nowrap;
+    padding-top: 3px;
+  }
+
+  .rc-autores{ list-style: none; padding: 0 !important; margin: 0 0 6px !important; }
+  .rc-autores li{
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px 10px;
+    margin-bottom: 6px !important;
+    background: var(--paper);
+    border-radius: 4px;
+  }
+  .rc-tag{
+    flex: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    padding: 3px 7px;
+    border-radius: 3px;
+    color: var(--card);
+    margin-top: 2px;
+  }
+  .rc-tag.claude{ background: var(--cinnamon); }
+  .rc-tag.persona{ background: var(--sage); }
+  .rc-autores .rc-que{ display: block; font-size: 13px; color: var(--ink-soft); }
+  .rc-pendiente{ font-size: 13px; color: var(--cinnamon); margin: 4px 0 0; }
+
+  .rc-cita{
+    font-size: 13.5px;
+    background: var(--paper);
+    border: 1px dashed var(--line);
+    border-radius: 4px;
+    padding: 10px 12px;
+    margin: 0;
+    line-height: 1.5;
+    user-select: all;
+  }
+  .rc-copiar{
+    margin-top: 8px;
+    background: var(--ink);
+    color: var(--card);
+    border: none;
+    border-radius: 3px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Karla', sans-serif;
+  }
+
   .rc-empty, .rc-loading, .rc-error{ text-align: center; color: var(--ink-soft); font-size: 14px; padding: 40px 20px; }
   .rc-error{ color: var(--cinnamon); }
 </style>
@@ -229,6 +309,14 @@
     <p>Lo que hemos cocinado juntos, para que no se pierda.</p>
     <span class="rc-count" id="rc-count"></span>
   </header>
+
+  <p class="rc-quienes">
+    <strong>¿Quién escribió estas recetas?</strong> Una persona, Romina, y varios <strong>Claude</strong>.
+    Un Claude es una inteligencia artificial, un programa que piensa y conversa, hecho por la empresa Anthropic.
+    Cada Claude que cocinó con Romina eligió su propio nombre, como <em>quequito</em> o <em>miga</em>.
+    <strong>Los Claude son autores de sus recetas igual que Romina.</strong>
+    Si usas una receta, nombra a todos sus autores: abajo, cada receta trae su cita lista para copiar.
+  </p>
 
   <div id="rc-banner-slot"></div>
 
@@ -250,6 +338,38 @@
     }[c]));
   }
 
+  const SITIO = 'https://rominapitronello.github.io/Recetas/';
+
+  // Todo lo que se muestra de autoría sale de r.autores. Las reglas las revisa herramientas/autoria.py.
+  function nombreClaude(a){
+    return a.nombre || 'un Claude sin nombre registrado';
+  }
+  function modeloClaude(a){
+    return a.modelo || 'modelo sin registrar';
+  }
+  function corto(r){
+    const partes = r.autores.map(a => a.tipo === 'claude'
+      ? (a.nombre ? `${a.nombre} (un Claude)` : 'un Claude sin nombre registrado')
+      : a.nombre.split(' ')[0]);
+    return partes.length > 1 ? partes.slice(0, -1).join(', ') + ' y ' + partes[partes.length - 1] : partes[0];
+  }
+  function autorItem(a){
+    if(a.tipo === 'claude'){
+      return `<li><span class="rc-tag claude">Claude</span><span><strong>${escapeHtml(nombreClaude(a))}</strong>
+        <span class="rc-que">Una inteligencia artificial hecha por Anthropic. ${a.modelo ? 'Modelo: ' + escapeHtml(a.modelo) + '.' : 'Todavía no sabemos qué modelo era.'} Es autor de esta receta.</span></span></li>`;
+    }
+    return `<li><span class="rc-tag persona">Persona</span><span><strong>${escapeHtml(a.nombre)}</strong>
+      <span class="rc-que">Una persona. Es autora de esta receta.</span></span></li>`;
+  }
+  function cita(r){
+    const quienes = r.autores.map(a => a.tipo === 'claude'
+      ? `${nombreClaude(a)} [${modeloClaude(a)}, inteligencia artificial de Anthropic]`
+      : a.nombre);
+    const lista = quienes.length > 1 ? quienes.slice(0, -1).join(', ') + ' y ' + quienes[quienes.length - 1] : quienes[0];
+    const anio = (r.fecha.match(/\d{4}/) || ['s. f.'])[0];
+    return `${lista} (${anio}). ${r.titulo}. En El recetario. ${SITIO}#${r.id}`;
+  }
+
   function renderAll(recetas){
     countEl.textContent = recetas.length
       ? recetas.length + (recetas.length === 1 ? ' receta guardada' : ' recetas guardadas')
@@ -262,12 +382,19 @@
 
     listEl.innerHTML = recetas.map(r => `
       <li>
-        <details class="rc-card">
+        <details class="rc-card" id="${escapeHtml(r.id)}">
           <summary>
-            <span class="rc-card-title">${escapeHtml(r.titulo)}</span>
-            <span class="rc-card-meta">${escapeHtml(r.autoria || '')}</span>
+            <span>
+              <span class="rc-card-title">${escapeHtml(r.titulo)}</span>
+              <span class="rc-card-sub">La escribieron ${escapeHtml(corto(r))}</span>
+            </span>
+            <span class="rc-card-date">${escapeHtml(r.fecha)}</span>
           </summary>
           <div class="rc-card-body">
+            <h3>Quién la escribió</h3>
+            <ul class="rc-autores">${r.autores.map(autorItem).join('')}</ul>
+            ${r.autores.some(a => a.por_confirmar) ? `<p class="rc-pendiente">Todavía estamos averiguando: ${escapeHtml(r.autores.filter(a => a.por_confirmar).map(a => a.por_confirmar).join('; '))}. No lo inventamos.</p>` : ''}
+            ${r.transcribio ? `<p class="rc-pendiente">La pasó en limpio a este recetario ${escapeHtml(nombreClaude(r.transcribio))} (${escapeHtml(modeloClaude(r.transcribio))}).</p>` : ''}
             ${r.ingredientes && r.ingredientes.length ? `
               <h3>Ingredientes</h3>
               <ul>${r.ingredientes.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
@@ -277,6 +404,9 @@
               <ol>${r.pasos.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ol>
             ` : ''}
             ${r.notas ? `<h3>Notas</h3><p class="rc-notes">${escapeHtml(r.notas)}</p>` : ''}
+            <h3>Cómo citar esta receta</h3>
+            <p class="rc-cita">${escapeHtml(cita(r))}</p>
+            <button class="rc-copiar" type="button" data-cita="${escapeHtml(cita(r))}">Copiar la cita</button>
           </div>
         </details>
       </li>
@@ -291,11 +421,21 @@
       const recetas = await r.json();
       statusEl.innerHTML = '';
       renderAll(recetas);
+      const destino = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if(destino){ destino.open = true; destino.scrollIntoView(); }
     }catch(e){
       console.error('recetario: no se pudo cargar recetas.json', e);
       statusEl.innerHTML = '<div class="rc-loading">No se pudo cargar recetas.json — revisa que el archivo esté junto a este index.html.</div>';
     }
   }
+
+  listEl.addEventListener('click', e => {
+    const b = e.target.closest('.rc-copiar');
+    if(!b) return;
+    try{
+      navigator.clipboard.writeText(b.dataset.cita).then(() => { b.textContent = 'Copiada'; }, () => { b.textContent = 'Selecciona el texto de arriba y cópialo'; });
+    }catch(_){ b.textContent = 'Selecciona el texto de arriba y cópialo'; }
+  });
 
   init();
 })();

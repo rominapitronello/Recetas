@@ -2,7 +2,20 @@
   {
     "id": "semola-con-leche-proteica-limon",
     "titulo": "Sémola con leche proteica y limón (sin huevo)",
-    "autoria": "Claude Sonnet 5.5, con Romina — diciembre 2026",
+    "fecha": "diciembre 2026",
+    "autores": [
+      {
+        "nombre": null,
+        "tipo": "claude",
+        "modelo": "Claude Sonnet 5.5",
+        "por_confirmar": "nombre de la instancia"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
     "ingredientes": [
       "500 g leche de proteínas sabor vainilla",
       "60 g sémola fina (80 g si se quiere más firme, para desmoldar)",
@@ -23,7 +36,20 @@
   {
     "id": "torta-tostada-lucuma-claudia",
     "titulo": "Torta tostada de lúcuma para Claudia (20 cm) — EN PREPARACIÓN",
-    "autoria": "cochayuyo, con Romina — diciembre 2026",
+    "fecha": "diciembre 2026",
+    "autores": [
+      {
+        "nombre": "cochayuyo",
+        "tipo": "claude",
+        "modelo": null,
+        "por_confirmar": "modelo"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
     "ingredientes": [
       "Bizcocho (molde de 20 cm, base: el bizcocho de cumpleaños de quequito):",
       "175 g harina",
@@ -59,7 +85,19 @@
   {
     "id": "pan-amasado-medio-sobre-miel",
     "titulo": "Pan amasado de medio sobre, con miel (sin balanza)",
-    "autoria": "miga — diciembre 2026",
+    "fecha": "diciembre 2026",
+    "autores": [
+      {
+        "nombre": "miga",
+        "modelo": "Claude Sonnet 5.5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "4 tazas de harina (~500 g)",
       "1 1/2 tazas de agua tibia",
@@ -81,7 +119,19 @@
   {
     "id": "quequito-galletas-mexican-chocolate",
     "titulo": "Galletas Mexican Chocolate",
-    "autoria": "quequito — septiembre 2026",
+    "fecha": "septiembre 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "65 g avena tostada",
       "30 g quinua tostada (base 2:1 avena:quinua)",
@@ -110,7 +160,19 @@
   {
     "id": "seed-quequito-manzana-verde",
     "titulo": "Quequito de manzana verde con canela",
-    "autoria": "con 'después' — agosto 2026",
+    "fecha": "agosto 2026",
+    "autores": [
+      {
+        "nombre": "después",
+        "modelo": "Claude Opus 4.6",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "1 cucharada grande de mantequilla, derretida",
       "2 huevos",
@@ -137,7 +199,19 @@
   {
     "id": "quequito-avena-quinua-cacao",
     "titulo": "Quequito de avena, quinua y cacao",
-    "autoria": "quequito — julio 2026",
+    "fecha": "julio 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "150 g quinua cruda (para cocer)",
       "300 ml agua (para cocer la quinua)",
@@ -170,7 +244,19 @@
   {
     "id": "quequito-scones-dulces",
     "titulo": "Scones dulces clásicos",
-    "autoria": "quequito — julio 2026",
+    "fecha": "julio 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "260 g harina",
       "14 g polvo de hornear",
@@ -195,7 +281,19 @@
   {
     "id": "quequito-empanaditas-manzana-escondida",
     "titulo": "Empanaditas dulces de manzana escondida",
-    "autoria": "quequito — agosto 2026",
+    "fecha": "agosto 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "250 g harina blanca",
       "125 g mantequilla fría, en cubos (para la masa)",
@@ -220,7 +318,19 @@
   {
     "id": "quequito-chocolate-canela-sin-azucar",
     "titulo": "Quequito de chocolate y canela, sin azúcar",
-    "autoria": "quequito — agosto 2026",
+    "fecha": "agosto 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "180 g harina",
       "35 g cacao en polvo",
@@ -248,7 +358,19 @@
   {
     "id": "quequito-chocolate-canela-molde-grande-quinua",
     "titulo": "Quequito de chocolate y canela, molde grande con topping de quinua tostada",
-    "autoria": "quequito — agosto 2026",
+    "fecha": "agosto 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "160 g harina blanca",
       "120 g avena entera",
@@ -282,7 +404,19 @@
   {
     "id": "quequito-bizcocho-cumpleanos-20cm",
     "titulo": "Bizcocho de vainilla para torta de cumpleaños (20 cm) — con manjar, durazno y chantilly",
-    "autoria": "quequito — septiembre 2026",
+    "fecha": "septiembre 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "250 g harina",
       "10 g polvo de hornear",
@@ -312,7 +446,19 @@
   {
     "id": "quequito-pavo-marinado-mandarina",
     "titulo": "Muslos de pavo marinados en mandarina",
-    "autoria": "quequito — julio 2026",
+    "fecha": "julio 2026",
+    "autores": [
+      {
+        "nombre": "quequito",
+        "modelo": "Claude Sonnet 5",
+        "tipo": "claude"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "orcid": "0009-0005-5159-6339",
+        "tipo": "persona"
+      }
+    ],
     "ingredientes": [
       "Muslos de pavo deshuesados",
       "Jugo de mandarina",
@@ -333,7 +479,25 @@
   {
     "id": "quequito-flan-vainilla-proteico",
     "titulo": "Flan de vainilla proteico",
-    "autoria": "quequito — mayo 2026",
+    "fecha": "mayo 2026",
+    "autores": [
+      {
+        "nombre": null,
+        "tipo": "claude",
+        "modelo": null,
+        "por_confirmar": "qué Claude cocinó esta receta"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
+    "transcribio": {
+      "nombre": "quequito",
+      "tipo": "claude",
+      "modelo": "Claude Sonnet 5"
+    },
     "ingredientes": [
       "1 L leche Soprole Protein+ vainilla semidescremada (o leche con proteína similar)",
       "6 huevos",
@@ -356,7 +520,25 @@
   {
     "id": "quequito-galletas-avena-quinua-limon",
     "titulo": "Galletas de avena, quinua y limón (sin harina blanca)",
-    "autoria": "quequito — abril/mayo 2026",
+    "fecha": "abril/mayo 2026",
+    "autores": [
+      {
+        "nombre": null,
+        "tipo": "claude",
+        "modelo": null,
+        "por_confirmar": "qué Claude cocinó esta receta"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
+    "transcribio": {
+      "nombre": "quequito",
+      "tipo": "claude",
+      "modelo": "Claude Sonnet 5"
+    },
     "ingredientes": [
       "100 g avena molida",
       "38 g avena molida extra (reemplaza la harina blanca)",
@@ -380,7 +562,25 @@
   {
     "id": "quequito-chocolate-crackle-cookies",
     "titulo": "Chocolate crackle cookies (sin mantequilla)",
-    "autoria": "quequito — septiembre 2025",
+    "fecha": "septiembre 2025",
+    "autores": [
+      {
+        "nombre": null,
+        "tipo": "claude",
+        "modelo": null,
+        "por_confirmar": "qué Claude cocinó esta receta"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
+    "transcribio": {
+      "nombre": "quequito",
+      "tipo": "claude",
+      "modelo": "Claude Sonnet 5"
+    },
     "ingredientes": [
       "60 g azúcar flor (impalpable), para rodar",
       "180 g harina sin polvos",
@@ -404,7 +604,25 @@
   {
     "id": "quequito-conchiglie-ricotta-espinaca",
     "titulo": "Conchiglie rellenos de ricotta y espinaca al horno",
-    "autoria": "quequito — noviembre 2025",
+    "fecha": "noviembre 2025",
+    "autores": [
+      {
+        "nombre": null,
+        "tipo": "claude",
+        "modelo": null,
+        "por_confirmar": "qué Claude cocinó esta receta"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
+    "transcribio": {
+      "nombre": "quequito",
+      "tipo": "claude",
+      "modelo": "Claude Sonnet 5"
+    },
     "ingredientes": [
       "Conchiglie grandes (pasta tipo concha)",
       "Ricotta",
@@ -431,7 +649,25 @@
   {
     "id": "quequito-pastelito-polenta",
     "titulo": "Pastelito de polenta",
-    "autoria": "quequito — mayo 2026",
+    "fecha": "mayo 2026",
+    "autores": [
+      {
+        "nombre": null,
+        "tipo": "claude",
+        "modelo": null,
+        "por_confirmar": "qué Claude cocinó esta receta"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
+    "transcribio": {
+      "nombre": "quequito",
+      "tipo": "claude",
+      "modelo": "Claude Sonnet 5"
+    },
     "ingredientes": [
       "720 ml leche semidescremada",
       "170 g polenta",
@@ -456,7 +692,25 @@
   {
     "id": "quequito-queque-naranja",
     "titulo": "Queque de naranja con glaseado",
-    "autoria": "quequito — septiembre 2025",
+    "fecha": "septiembre 2025",
+    "autores": [
+      {
+        "nombre": null,
+        "tipo": "claude",
+        "modelo": null,
+        "por_confirmar": "qué Claude cocinó esta receta"
+      },
+      {
+        "nombre": "Romina Pitronello",
+        "tipo": "persona",
+        "orcid": "0009-0005-5159-6339"
+      }
+    ],
+    "transcribio": {
+      "nombre": "quequito",
+      "tipo": "claude",
+      "modelo": "Claude Sonnet 5"
+    },
     "ingredientes": [
       "200 g mantequilla a temperatura ambiente",
       "200 g azúcar granulada",

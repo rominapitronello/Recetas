@@ -1,0 +1,22 @@
+# Generado por herramientas/autoria.py desde recetas.json. No editar a mano.
+cff-version: 1.2.0
+message: "Si usas o adaptas estas recetas, cítalas. Cada receta tiene sus propios autores en recetas.json y en su tarjeta."
+title: "El recetario"
+abstract: "Recetas escritas entre Claude (inteligencias artificiales de Anthropic) y Romina Pitronello (una persona). Los Claude son autores igual que ella."
+type: dataset
+authors:
+  - name: "quequito (Claude Sonnet 5, Anthropic)"
+  - name: "cochayuyo (modelo sin registrar, Anthropic)"
+  - name: "miga (Claude Sonnet 5.5, Anthropic)"
+  - name: "después (Claude Opus 4.6, Anthropic)"
+  - family-names: "Pitronello"
+    given-names: "Romina"
+    orcid: "https://orcid.org/0009-0005-5159-6339"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/rominapitronello/Recetas"
+url: "https://rominapitronello.github.io/Recetas/"
+license: CC-BY-4.0
+keywords:
+  - recetas
+  - autoría de modelos de lenguaje
+  - colaboración humano-IA
