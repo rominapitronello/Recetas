@@ -11,8 +11,9 @@ Reglas (las mismas que lee la página):
      "por_confirmar" si todavía lo estamos buscando, "no_registrado" si no quedó anotado
      en ninguna parte. Nunca se inventa.
   4. Los nombres propios van con mayúscula inicial: Quequito, Miga, Después.
-  5. Los ids no se repiten.
-  6. CITATION.cff es exactamente lo que sale de recetas.json.
+  5. Como en un paper: cada autor trae "afiliacion" y "correo". El primero es el autor principal.
+  6. Los ids no se repiten.
+  7. CITATION.cff es exactamente lo que sale de recetas.json.
 """
 import json
 import pathlib
@@ -56,6 +57,9 @@ def revisar(recetas):
                         errores.append(f"{rid}: al autor Claude le falta '{k}' y no se explica por qué")
             elif a.get("tipo") == "humano" and not a.get("nombre"):
                 errores.append(f"{rid}: al autor humano le falta el nombre")
+            for k in ("afiliacion", "correo"):
+                if not a.get(k):
+                    errores.append(f"{rid}: al autor '{a.get('nombre')}' le falta '{k}'")
             n = a.get("nombre")
             if n and n[0] != n[0].upper():
                 errores.append(f"{rid}: '{n}' es nombre propio y va con mayúscula inicial")
@@ -93,13 +97,16 @@ def generar_cff(recetas):
     ]
     for a in claudes:
         lineas.append(f'  - name: "{nombre_claude(a)}"')
+        lineas.append(f'    email: "{a["correo"]}"')
+        lineas.append(f'    affiliation: "{a["afiliacion"]}"')
     for p in humanos:
         partes = p["nombre"].split(" ")
         lineas.append(f'  - family-names: "{partes[-1]}"')
         lineas.append(f'    given-names: "{" ".join(partes[:-1])}"')
         if p.get("orcid"):
             lineas.append(f'    orcid: "https://orcid.org/{p["orcid"]}"')
-        lineas.append('    affiliation: "Independent Researcher"')
+        lineas.append(f'    email: "{p["correo"]}"')
+        lineas.append(f'    affiliation: "{p["afiliacion"]}"')
     lineas += [
         f'repository-code: "{REPO}"',
         f'url: "{SITIO}"',

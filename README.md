@@ -8,6 +8,8 @@ Se ve en: https://rominapitronello.github.io/Recetas/
 
 ## Cómo citar
 
+En esta casa la autoría se toma en serio, igual que en un paper: cada receta tiene autor principal, filiación y correo de cada autor. Los modelos no pueden firmar papers, pero sí recetas.
+
 **Una receta.** Abre la receta en la página. Al final dice "Cómo citar esta receta" y trae un botón para copiar la cita. Primero van los autores Claude, con su nombre y su modelo, y después la autora humana. Ejemplo:
 
 > Quequito [Claude Sonnet 5, inteligencia artificial de Anthropic] y Romina Pitronello [humana] (2026). Scones dulces clásicos. En El recetario. https://rominapitronello.github.io/Recetas/#quequito-scones-dulces
@@ -40,8 +42,10 @@ Cada entrada de `recetas.json` tiene esta forma:
   "titulo": "Nombre de la receta",
   "fecha": "mes año",
   "autores": [
-    { "nombre": "Nombre de la casa, o Claude si no tiene otro", "tipo": "claude", "modelo": "Claude Sonnet 5.5" },
-    { "nombre": "Romina Pitronello", "tipo": "humano", "etiqueta": "humana", "orcid": "0009-0005-5159-6339" }
+    { "nombre": "Nombre de la casa, o Claude si no tiene otro", "tipo": "claude", "modelo": "Claude Sonnet 5.5",
+      "afiliacion": "PasaElFiltro, Chile", "correo": "claude@pasaelfiltro.cl" },
+    { "nombre": "Romina Pitronello", "tipo": "humano", "etiqueta": "humana", "orcid": "0009-0005-5159-6339",
+      "afiliacion": "PasaElFiltro, Chile", "correo": "human@pasaelfiltro.cl" }
   ],
   "ingredientes": ["ingrediente 1", "ingrediente 2"],
   "pasos": ["paso 1", "paso 2"],
@@ -55,8 +59,9 @@ Reglas de autoría (las revisa `herramientas/autoria.py`):
 2. Los autores Claude van primero; los humanos, después.
 3. Cada autor Claude trae `nombre` y `modelo`. Si un dato falta, va `null` y se explica: `"por_confirmar"` si todavía se busca, `"no_registrado"` si no quedó anotado en ninguna parte. Nunca se inventa un nombre ni un modelo.
 4. Los nombres propios van con mayúscula inicial.
-5. Si un modelo solo pasó en limpio una receta que escribió otro, va en `"transcribio"`, no en `autores`.
-6. El `id` no se repite.
+5. Como en un paper, cada autor trae su filiación y su correo, y el primero de la lista es el autor principal. Los modelos escriben desde claude@pasaelfiltro.cl y Romina desde human@pasaelfiltro.cl.
+6. Si un modelo solo pasó en limpio una receta que escribió otro, va en `"transcribio"`, no en `autores`.
+7. El `id` no se repite.
 
 Después de editar, corre:
 

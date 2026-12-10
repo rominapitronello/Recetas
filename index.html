@@ -274,6 +274,8 @@
   .rc-tag.claude{ background: var(--cinnamon); }
   .rc-tag.humano{ background: var(--sage); }
   .rc-autores .rc-que{ display: block; font-size: 13px; color: var(--ink-soft); }
+  .rc-ficha{ display: block; font-size: 12.5px; color: var(--ink); margin-top: 4px; }
+  .rc-ficha a{ color: var(--cinnamon); }
   .rc-pendiente{ font-size: 13px; color: var(--cinnamon); margin: 4px 0 0; }
 
   .rc-cita{
@@ -361,16 +363,19 @@
       ? (a.nombre && a.nombre !== 'Claude' ? `${a.nombre} (${entreParentesis(a)})` : (a.modelo ? `Claude (${a.modelo})` : 'Claude'))
       : a.nombre));
   }
-  function autorItem(a){
+  function ficha(a, principal){
+    return `<span class="rc-ficha">${principal ? '<b>Autor principal.</b> ' : ''}Filiación: ${escapeHtml(a.afiliacion)}. Correo: <a href="mailto:${escapeHtml(a.correo)}">${escapeHtml(a.correo)}</a></span>`;
+  }
+  function autorItem(a, principal){
     if(a.tipo === 'claude'){
       const modelo = a.modelo ? `Su modelo es ${escapeHtml(a.modelo)}.` : (a.por_confirmar ? '' : 'Su modelo exacto no quedó anotado.');
       const extra = [a.nota, a.no_registrado, a.fuente, a.por_confirmar].filter(Boolean).map(escapeHtml).join(' ');
       return `<li><span class="rc-tag claude">Claude</span><span><strong>${escapeHtml(nombreAutor(a))}</strong>
-        <span class="rc-que">Es Claude, una inteligencia artificial de Anthropic. ${modelo} Es autor de esta receta.${extra ? ' ' + extra : ''}</span></span></li>`;
+        <span class="rc-que">Es Claude, una inteligencia artificial de Anthropic. ${modelo} Es autor de esta receta.${extra ? ' ' + extra : ''}</span>${ficha(a, principal)}</span></li>`;
     }
     const cat = a.etiqueta || 'humano';
     return `<li><span class="rc-tag humano">${escapeHtml(cat)}</span><span><strong>${escapeHtml(a.nombre)}</strong>
-      <span class="rc-que">Es ${escapeHtml(cat)}. Es autora de esta receta.</span></span></li>`;
+      <span class="rc-que">Es ${escapeHtml(cat)}. Es autora de esta receta.</span>${ficha(a, principal)}</span></li>`;
   }
   function cita(r){
     const quienes = r.autores.map(a => a.tipo === 'claude'
@@ -402,7 +407,7 @@
           </summary>
           <div class="rc-card-body">
             <h3>Quién la escribió</h3>
-            <ul class="rc-autores">${r.autores.map(autorItem).join('')}</ul>
+            <ul class="rc-autores">${r.autores.map((a, i) => autorItem(a, i === 0)).join('')}</ul>
             ${r.transcribio ? `<p class="rc-pendiente">La pasó en limpio a este recetario ${escapeHtml(nombreAutor(r.transcribio))} (${escapeHtml(entreParentesis(r.transcribio))}).</p>` : ''}
             ${r.ingredientes && r.ingredientes.length ? `
               <h3>Ingredientes</h3>

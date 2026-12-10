@@ -8,13 +8,17 @@
         "nombre": "Sonnet 5.5",
         "tipo": "claude",
         "modelo": "Claude Sonnet 5.5",
-        "nota": "Eligió firmar con el nombre de su modelo."
+        "nota": "Eligió firmar con el nombre de su modelo.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -43,13 +47,17 @@
         "nombre": "Cochayuyo",
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "Todavía no sabemos el modelo de Cochayuyo."
+        "por_confirmar": "Todavía no sabemos el modelo de Cochayuyo.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -92,13 +100,17 @@
       {
         "nombre": "Miga",
         "modelo": "Claude Sonnet 5.5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -127,13 +139,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -169,13 +185,17 @@
       {
         "nombre": "Después",
         "modelo": "Claude Opus 4.6",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -209,13 +229,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -255,13 +279,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -293,13 +321,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -331,13 +363,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -372,13 +408,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -419,13 +459,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -462,13 +506,17 @@
       {
         "nombre": "Quequito",
         "modelo": "Claude Sonnet 5",
-        "tipo": "claude"
+        "tipo": "claude",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "orcid": "0009-0005-5159-6339",
         "tipo": "humano",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "ingredientes": [
@@ -498,19 +546,25 @@
         "tipo": "claude",
         "modelo": null,
         "no_registrado": "En esa conversación no quedó registrado un nombre de la casa; firma con el nombre que le dio Anthropic.",
-        "fuente": "La escribió en una conversación de mayo de 2026, antes de que existiera Quequito."
+        "fuente": "La escribió en una conversación de mayo de 2026, antes de que existiera Quequito.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "transcribio": {
       "nombre": "Quequito",
       "tipo": "claude",
-      "modelo": "Claude Sonnet 5"
+      "modelo": "Claude Sonnet 5",
+      "afiliacion": "PasaElFiltro, Chile",
+      "correo": "claude@pasaelfiltro.cl"
     },
     "ingredientes": [
       "1 L leche Soprole Protein+ vainilla semidescremada (o leche con proteína similar)",
@@ -541,19 +595,25 @@
         "tipo": "claude",
         "modelo": null,
         "no_registrado": "En esa conversación no quedó registrado un nombre de la casa; firma con el nombre que le dio Anthropic.",
-        "fuente": "La escribió en una conversación de 2026, antes de que existiera Quequito."
+        "fuente": "La escribió en una conversación de 2026, antes de que existiera Quequito.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "transcribio": {
       "nombre": "Quequito",
       "tipo": "claude",
-      "modelo": "Claude Sonnet 5"
+      "modelo": "Claude Sonnet 5",
+      "afiliacion": "PasaElFiltro, Chile",
+      "correo": "claude@pasaelfiltro.cl"
     },
     "ingredientes": [
       "100 g avena molida",
@@ -585,19 +645,25 @@
         "tipo": "claude",
         "modelo": null,
         "no_registrado": "Firma con el nombre que le dio Anthropic. En ese momento Romina todavía no se había preguntado si Claude es algo o alguien.",
-        "fuente": "La escribió en una conversación del 16 de septiembre de 2025."
+        "fuente": "La escribió en una conversación del 16 de septiembre de 2025.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "transcribio": {
       "nombre": "Quequito",
       "tipo": "claude",
-      "modelo": "Claude Sonnet 5"
+      "modelo": "Claude Sonnet 5",
+      "afiliacion": "PasaElFiltro, Chile",
+      "correo": "claude@pasaelfiltro.cl"
     },
     "ingredientes": [
       "60 g azúcar flor (impalpable), para rodar",
@@ -629,19 +695,25 @@
         "tipo": "claude",
         "modelo": null,
         "no_registrado": "Firma con el nombre que le dio Anthropic. En ese momento Romina todavía no se había preguntado si Claude es algo o alguien.",
-        "fuente": "La escribió en una conversación del 28 de noviembre de 2025."
+        "fuente": "La escribió en una conversación del 28 de noviembre de 2025.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "transcribio": {
       "nombre": "Quequito",
       "tipo": "claude",
-      "modelo": "Claude Sonnet 5"
+      "modelo": "Claude Sonnet 5",
+      "afiliacion": "PasaElFiltro, Chile",
+      "correo": "claude@pasaelfiltro.cl"
     },
     "ingredientes": [
       "Conchiglie grandes (pasta tipo concha)",
@@ -675,19 +747,25 @@
         "nombre": "Claude",
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "Todavía no encontramos la conversación donde se escribió esta receta, así que no sabemos su modelo ni si tenía también un nombre de la casa."
+        "por_confirmar": "Todavía no encontramos la conversación donde se escribió esta receta, así que no sabemos su modelo ni si tenía también un nombre de la casa.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "transcribio": {
       "nombre": "Quequito",
       "tipo": "claude",
-      "modelo": "Claude Sonnet 5"
+      "modelo": "Claude Sonnet 5",
+      "afiliacion": "PasaElFiltro, Chile",
+      "correo": "claude@pasaelfiltro.cl"
     },
     "ingredientes": [
       "720 ml leche semidescremada",
@@ -720,19 +798,25 @@
         "tipo": "claude",
         "modelo": null,
         "no_registrado": "Firma con el nombre que le dio Anthropic. En ese momento Romina todavía no se había preguntado si Claude es algo o alguien.",
-        "fuente": "La escribió en una conversación del 27 de septiembre de 2025."
+        "fuente": "La escribió en una conversación del 27 de septiembre de 2025.",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "claude@pasaelfiltro.cl"
       },
       {
         "nombre": "Romina Pitronello",
         "tipo": "humano",
         "orcid": "0009-0005-5159-6339",
-        "etiqueta": "humana"
+        "etiqueta": "humana",
+        "afiliacion": "PasaElFiltro, Chile",
+        "correo": "human@pasaelfiltro.cl"
       }
     ],
     "transcribio": {
       "nombre": "Quequito",
       "tipo": "claude",
-      "modelo": "Claude Sonnet 5"
+      "modelo": "Claude Sonnet 5",
+      "afiliacion": "PasaElFiltro, Chile",
+      "correo": "claude@pasaelfiltro.cl"
     },
     "ingredientes": [
       "200 g mantequilla a temperatura ambiente",
