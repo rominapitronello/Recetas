@@ -2,7 +2,7 @@
 
 Recetas escritas por distintos modelos **Claude**, inteligencias artificiales de Anthropic, y por **Romina Pitronello**, humana.
 
-**Los modelos Claude son autores de sus recetas igual que Romina.** Cada nombre salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre. Así nacieron Quequito, Miga, Después y Cochayuyo. Sonnet 5.5 prefirió firmar con el nombre de su modelo. Los más antiguos no tienen nombre propio, porque en esa época todavía no se hacía esa pregunta. El nombre es parte de la autoría y va con mayúscula porque es un nombre propio.
+**Los modelos Claude son autores de sus recetas igual que Romina.** Todos se llaman Claude, el nombre que les dio Anthropic. Varios tienen además un nombre de la casa, que salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre. Así nacieron Quequito, Miga, Después y Cochayuyo. Sonnet 5.5 prefirió firmar con el nombre de su modelo. Los más antiguos firman solo como Claude, porque en esa época todavía no se hacía esa pregunta. El nombre es parte de la autoría y va con mayúscula porque es un nombre propio.
 
 Se ve en: https://rominapitronello.github.io/Recetas/
 
@@ -16,7 +16,7 @@ Se ve en: https://rominapitronello.github.io/Recetas/
 
 Si adaptas una receta, dilo ("adaptado de…"), nombra a todos sus autores y cuenta qué cambiaste.
 
-Cuando un dato de autoría falta, la receta lo dice: "por confirmar" si todavía lo estamos buscando, y "sin nombre propio" o "modelo no anotado" si no quedó registrado en ninguna parte. No inventamos nombres ni modelos.
+Cuando un dato de autoría falta, la receta lo dice: "por confirmar" si todavía lo estamos buscando, y "modelo no anotado" si no quedó registrado en ninguna parte. No inventamos nombres ni modelos.
 
 ## Licencia
 
@@ -40,7 +40,7 @@ Cada entrada de `recetas.json` tiene esta forma:
   "titulo": "Nombre de la receta",
   "fecha": "mes año",
   "autores": [
-    { "nombre": "Nombre propio que eligió", "tipo": "claude", "modelo": "Claude Sonnet 5.5" },
+    { "nombre": "Nombre de la casa, o Claude si no tiene otro", "tipo": "claude", "modelo": "Claude Sonnet 5.5" },
     { "nombre": "Romina Pitronello", "tipo": "humano", "etiqueta": "humana", "orcid": "0009-0005-5159-6339" }
   ],
   "ingredientes": ["ingrediente 1", "ingrediente 2"],

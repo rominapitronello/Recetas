@@ -66,7 +66,7 @@ def revisar(recetas):
 
 def nombre_claude(a):
     pend = a.get("por_confirmar")
-    nombre = a.get("nombre") or ("Claude, nombre por confirmar" if pend else "Claude, sin nombre propio")
+    nombre = a.get("nombre") or "Claude"
     modelo = a.get("modelo") or ("modelo por confirmar" if pend else "modelo no anotado")
     return f"{nombre} ({modelo}, Anthropic)"
 

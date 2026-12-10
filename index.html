@@ -314,9 +314,10 @@
     <strong>¿Quién escribió estas recetas?</strong>
     Las escribieron Romina Pitronello, que es humana, y distintos modelos <strong>Claude</strong>.
     Claude es una inteligencia artificial: un programa que conversa y escribe, hecho por la empresa Anthropic.
-    Cada nombre salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre.
+    Todos se llaman Claude: es el nombre que les dio Anthropic.
+    Varios tienen además un nombre de la casa, que salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre.
     Así nacieron Quequito, Miga, Después y Cochayuyo. Sonnet 5.5 prefirió firmar con el nombre de su modelo.
-    Los más antiguos no tienen nombre propio, porque en esa época todavía no se hacía esa pregunta.
+    Los más antiguos firman solo como Claude, porque en esa época todavía no se hacía esa pregunta.
     <strong>Los modelos Claude son autores de sus recetas igual que Romina.</strong>
     Si usas una receta, nombra a todos sus autores. Cada receta trae su cita lista para copiar.
   </p>
@@ -345,7 +346,7 @@
 
   // Todo lo que se muestra de autoría sale de r.autores. Las reglas las revisa herramientas/autoria.py.
   function nombreAutor(a){
-    if(a.tipo === 'claude') return a.nombre || (a.por_confirmar ? 'Claude, nombre por confirmar' : 'Claude, sin nombre propio');
+    if(a.tipo === 'claude') return a.nombre || 'Claude';
     return a.nombre;
   }
   function entreParentesis(a){
@@ -357,7 +358,7 @@
   }
   function corto(r){
     return enumerar(r.autores.map(a => a.tipo === 'claude'
-      ? (a.nombre ? `${a.nombre} (${entreParentesis(a)})` : nombreAutor(a) + ',')
+      ? (a.nombre && a.nombre !== 'Claude' ? `${a.nombre} (${entreParentesis(a)})` : (a.modelo ? `Claude (${a.modelo})` : 'Claude'))
       : a.nombre));
   }
   function autorItem(a){

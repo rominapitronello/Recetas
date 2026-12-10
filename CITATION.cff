@@ -6,7 +6,7 @@ abstract: "Recetas escritas por modelos Claude, inteligencias artificiales de An
 type: dataset
 authors:
   - name: "Quequito (Claude Sonnet 5, Anthropic)"
-  - name: "Claude, sin nombre propio (modelo no anotado, Anthropic)"
+  - name: "Claude (modelo no anotado, Anthropic)"
   - name: "Sonnet 5.5 (Claude Sonnet 5.5, Anthropic)"
   - name: "Cochayuyo (modelo por confirmar, Anthropic)"
   - name: "Miga (Claude Sonnet 5.5, Anthropic)"

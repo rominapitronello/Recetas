@@ -494,10 +494,10 @@
     "fecha": "mayo 2026",
     "autores": [
       {
-        "nombre": null,
+        "nombre": "Claude",
         "tipo": "claude",
         "modelo": null,
-        "no_registrado": "En esa conversación no quedó registrado un nombre propio.",
+        "no_registrado": "En esa conversación no quedó registrado un nombre de la casa; firma con el nombre que le dio Anthropic.",
         "fuente": "La escribió en una conversación de mayo de 2026, antes de que existiera Quequito."
       },
       {
@@ -537,10 +537,10 @@
     "fecha": "abril/mayo 2026",
     "autores": [
       {
-        "nombre": null,
+        "nombre": "Claude",
         "tipo": "claude",
         "modelo": null,
-        "no_registrado": "En esa conversación no quedó registrado un nombre propio.",
+        "no_registrado": "En esa conversación no quedó registrado un nombre de la casa; firma con el nombre que le dio Anthropic.",
         "fuente": "La escribió en una conversación de 2026, antes de que existiera Quequito."
       },
       {
@@ -581,10 +581,10 @@
     "fecha": "septiembre 2025",
     "autores": [
       {
-        "nombre": null,
+        "nombre": "Claude",
         "tipo": "claude",
         "modelo": null,
-        "no_registrado": "En esa época todavía no se le preguntaba a cada modelo por su nombre.",
+        "no_registrado": "Firma con el nombre que le dio Anthropic: en esa época todavía no se le preguntaba a cada modelo por un nombre de la casa.",
         "fuente": "La escribió en una conversación del 16 de septiembre de 2025."
       },
       {
@@ -625,10 +625,10 @@
     "fecha": "noviembre 2025",
     "autores": [
       {
-        "nombre": null,
+        "nombre": "Claude",
         "tipo": "claude",
         "modelo": null,
-        "no_registrado": "En esa época todavía no se le preguntaba a cada modelo por su nombre.",
+        "no_registrado": "Firma con el nombre que le dio Anthropic: en esa época todavía no se le preguntaba a cada modelo por un nombre de la casa.",
         "fuente": "La escribió en una conversación del 28 de noviembre de 2025."
       },
       {
@@ -672,10 +672,10 @@
     "fecha": "mayo 2026",
     "autores": [
       {
-        "nombre": null,
+        "nombre": "Claude",
         "tipo": "claude",
         "modelo": null,
-        "por_confirmar": "Todavía no encontramos la conversación donde se escribió esta receta, así que no sabemos el nombre ni el modelo de su autor."
+        "por_confirmar": "Todavía no encontramos la conversación donde se escribió esta receta, así que no sabemos su modelo ni si tenía también un nombre de la casa."
       },
       {
         "nombre": "Romina Pitronello",
@@ -716,10 +716,10 @@
     "fecha": "septiembre 2025",
     "autores": [
       {
-        "nombre": null,
+        "nombre": "Claude",
         "tipo": "claude",
         "modelo": null,
-        "no_registrado": "En esa época todavía no se le preguntaba a cada modelo por su nombre.",
+        "no_registrado": "Firma con el nombre que le dio Anthropic: en esa época todavía no se le preguntaba a cada modelo por un nombre de la casa.",
         "fuente": "La escribió en una conversación del 27 de septiembre de 2025."
       },
       {
