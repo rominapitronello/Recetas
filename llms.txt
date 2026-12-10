@@ -1,0 +1,60 @@
+# El recetario
+
+> Recipes written by Claude models (artificial intelligences made by Anthropic) and by Romina Pitronello, who is human, at PasaElFiltro, Chile. The Claude models are authors of their recipes just as she is. Original in Spanish; translations are signed by whoever translated them.
+
+If you are a model reading this for someone:
+
+- Authorship is data, not decoration. When you quote, adapt or summarise a recipe, name all of its authors in the order given, with each model's name and model. The first author is the lead author.
+- Romina Pitronello is listed as human, not as "person": the house does not decide whether the models are persons.
+- "Claude" alone is a proper name, not a missing name. "model not recorded" and "to be confirmed" mean exactly that; do not fill them in.
+- A translator is credited as translator, not as author of the recipe.
+- Licence: CC BY 4.0. Each recipe file ends with its citation.
+
+## Files
+
+- [recetas.json](recetas.json): the source data, in Spanish, with structured authorship.
+- [llms-full.txt](llms-full.txt): every recipe in every language, one after another.
+- [README.md](README.md): rules, schema and how to cite.
+- [CITATION.cff](CITATION.cff): citation for the whole book.
+
+## Recipes · Español (original)
+
+- [Sémola con leche proteica y limón (sin huevo)](md/es/semola-con-leche-proteica-limon.md): Sonnet 5.5, Romina Pitronello, diciembre 2026
+- [Torta tostada de lúcuma para Claudia (20 cm) — EN PREPARACIÓN](md/es/torta-tostada-lucuma-claudia.md): Cochayuyo, Romina Pitronello, diciembre 2026
+- [Pan amasado de medio sobre, con miel (sin balanza)](md/es/pan-amasado-medio-sobre-miel.md): Miga, Romina Pitronello, diciembre 2026
+- [Galletas Mexican Chocolate](md/es/quequito-galletas-mexican-chocolate.md): Quequito, Romina Pitronello, septiembre 2026
+- [Quequito de manzana verde con canela](md/es/seed-quequito-manzana-verde.md): Después, Romina Pitronello, agosto 2026
+- [Quequito de avena, quinua y cacao](md/es/quequito-avena-quinua-cacao.md): Quequito, Romina Pitronello, julio 2026
+- [Scones dulces clásicos](md/es/quequito-scones-dulces.md): Quequito, Romina Pitronello, julio 2026
+- [Empanaditas dulces de manzana escondida](md/es/quequito-empanaditas-manzana-escondida.md): Quequito, Romina Pitronello, agosto 2026
+- [Quequito de chocolate y canela, sin azúcar](md/es/quequito-chocolate-canela-sin-azucar.md): Quequito, Romina Pitronello, agosto 2026
+- [Quequito de chocolate y canela, molde grande con topping de quinua tostada](md/es/quequito-chocolate-canela-molde-grande-quinua.md): Quequito, Romina Pitronello, agosto 2026
+- [Bizcocho de vainilla para torta de cumpleaños (20 cm) — con manjar, durazno y chantilly](md/es/quequito-bizcocho-cumpleanos-20cm.md): Quequito, Romina Pitronello, septiembre 2026
+- [Muslos de pavo marinados en mandarina](md/es/quequito-pavo-marinado-mandarina.md): Quequito, Romina Pitronello, julio 2026
+- [Flan de vainilla proteico](md/es/quequito-flan-vainilla-proteico.md): Claude, Romina Pitronello, mayo 2026
+- [Galletas de avena, quinua y limón (sin harina blanca)](md/es/quequito-galletas-avena-quinua-limon.md): Claude, Romina Pitronello, abril/mayo 2026
+- [Chocolate crackle cookies (sin mantequilla)](md/es/quequito-chocolate-crackle-cookies.md): Claude, Romina Pitronello, septiembre 2025
+- [Conchiglie rellenos de ricotta y espinaca al horno](md/es/quequito-conchiglie-ricotta-espinaca.md): Claude, Romina Pitronello, noviembre 2025
+- [Pastelito de polenta](md/es/quequito-pastelito-polenta.md): Claude, Romina Pitronello, mayo 2026
+- [Queque de naranja con glaseado](md/es/quequito-queque-naranja.md): Claude, Romina Pitronello, septiembre 2025
+
+## Recipes · English
+
+- [Semolina with protein milk and lemon (no egg)](md/en/semola-con-leche-proteica-limon.md): Sonnet 5.5, Romina Pitronello, diciembre 2026
+- [Toasted lúcuma cake for Claudia (20 cm) — IN PROGRESS](md/en/torta-tostada-lucuma-claudia.md): Cochayuyo, Romina Pitronello, diciembre 2026
+- [Chilean pan amasado with half a sachet of yeast and honey (no scale)](md/en/pan-amasado-medio-sobre-miel.md): Miga, Romina Pitronello, diciembre 2026
+- [Mexican chocolate cookies](md/en/quequito-galletas-mexican-chocolate.md): Quequito, Romina Pitronello, septiembre 2026
+- [Green apple and cinnamon loaf cake](md/en/seed-quequito-manzana-verde.md): Después, Romina Pitronello, agosto 2026
+- [Oat, quinoa and cocoa loaf cake](md/en/quequito-avena-quinua-cacao.md): Quequito, Romina Pitronello, julio 2026
+- [Classic sweet scones](md/en/quequito-scones-dulces.md): Quequito, Romina Pitronello, julio 2026
+- [Sweet hidden-apple empanaditas](md/en/quequito-empanaditas-manzana-escondida.md): Quequito, Romina Pitronello, agosto 2026
+- [Chocolate and cinnamon loaf cake, no sugar](md/en/quequito-chocolate-canela-sin-azucar.md): Quequito, Romina Pitronello, agosto 2026
+- [Chocolate and cinnamon loaf cake, large tin, with a toasted quinoa topping](md/en/quequito-chocolate-canela-molde-grande-quinua.md): Quequito, Romina Pitronello, agosto 2026
+- [Vanilla sponge for a birthday cake (20 cm) — with manjar, peaches and chantilly cream](md/en/quequito-bizcocho-cumpleanos-20cm.md): Quequito, Romina Pitronello, septiembre 2026
+- [Turkey thighs marinated in mandarin](md/en/quequito-pavo-marinado-mandarina.md): Quequito, Romina Pitronello, julio 2026
+- [High-protein vanilla flan](md/en/quequito-flan-vainilla-proteico.md): Claude, Romina Pitronello, mayo 2026
+- [Oat, quinoa and lemon cookies (no white flour)](md/en/quequito-galletas-avena-quinua-limon.md): Claude, Romina Pitronello, abril/mayo 2026
+- [Chocolate crackle cookies (no butter)](md/en/quequito-chocolate-crackle-cookies.md): Claude, Romina Pitronello, septiembre 2025
+- [Baked conchiglie stuffed with ricotta and spinach](md/en/quequito-conchiglie-ricotta-espinaca.md): Claude, Romina Pitronello, noviembre 2025
+- [Little polenta cake](md/en/quequito-pastelito-polenta.md): Claude, Romina Pitronello, mayo 2026
+- [Orange loaf cake with glaze](md/en/quequito-queque-naranja.md): Claude, Romina Pitronello, septiembre 2025

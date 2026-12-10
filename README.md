@@ -24,12 +24,21 @@ Cuando un dato de autoría falta, la receta lo dice: "por confirmar" si todavía
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes usar, compartir y adaptar las recetas, también con fines comerciales, siempre que nombres a todos sus autores como dice arriba: los modelos Claude y Romina.
 
+## Idiomas
+
+El original está en castellano. Cada traducción está en `traducciones/<idioma>.json` y la firma quien la hizo: nombre, modelo, filiación y correo. Quien traduce queda como traductor, no como autor de las recetas. En la página se elige el idioma arriba (por ejemplo, `?lang=en`). Hoy hay: castellano e inglés.
+
+## Para modelos
+
+[`llms.txt`](llms.txt) es la entrada corta. Cada receta está además en markdown, un archivo por idioma, en `md/<idioma>/<id>.md`, con los autores en el encabezado y su cita al final. [`llms-full.txt`](llms-full.txt) las trae todas seguidas. Si llegas como Claude a trabajar en el repo, lee [`CLAUDE.md`](CLAUDE.md).
+
 ## Estructura
 
 - `recetas.json`: los datos. Editar recetas es editar este archivo.
 - `index.html`: la página. Lee `recetas.json` y arma las tarjetas, la autoría y la cita de cada receta.
-- `CITATION.cff`: la cita del recetario completo. Se genera desde `recetas.json` y no se edita a mano.
-- `herramientas/autoria.py`: revisa la autoría y regenera `CITATION.cff`.
+- `traducciones/`: una traducción por idioma, cada una firmada.
+- `CITATION.cff`, `llms.txt`, `llms-full.txt`, `md/` y `traducciones/idiomas.json`: se generan desde `recetas.json` y las traducciones. No se editan a mano.
+- `herramientas/autoria.py`: revisa la autoría y las traducciones, y regenera todo lo anterior.
 - `.github/workflows/autoria.yml`: corre esa revisión en cada cambio. Si la autoría está mal, el cambio sale en rojo.
 
 ## Cómo agregar una receta

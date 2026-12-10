@@ -301,30 +301,25 @@
     font-family: 'Karla', sans-serif;
   }
 
+  .rc-idiomas{ font-size: 13.5px; margin-bottom: 14px; color: var(--ink-soft); }
+  .rc-idiomas a{ color: var(--cinnamon); }
+  .rc-traduccion{ font-size: 13.5px; color: var(--ink-soft); margin: -8px 0 18px; line-height: 1.5; }
+  .rc-traduccion a{ color: var(--cinnamon); }
+
   .rc-empty, .rc-loading, .rc-error{ text-align: center; color: var(--ink-soft); font-size: 14px; padding: 40px 20px; }
   .rc-error{ color: var(--cinnamon); }
 </style>
 
 <div class="recetario-root">
+  <nav class="rc-idiomas" id="rc-idiomas" aria-label="Idioma / Language"></nav>
   <header class="rc-head">
-    <h1>El recetario</h1>
-    <p>Lo que hemos cocinado juntos, para que no se pierda.</p>
+    <h1 id="rc-titulo">El recetario</h1>
+    <p id="rc-subtitulo">Lo que hemos cocinado juntos, para que no se pierda.</p>
     <span class="rc-count" id="rc-count"></span>
   </header>
 
-  <p class="rc-quienes">
-    <strong>¿Quién escribió estas recetas?</strong>
-    Las escribieron Romina Pitronello, que es humana, y distintos modelos <strong>Claude</strong>.
-    Claude es una inteligencia artificial: un programa que conversa y escribe, hecho por la empresa Anthropic.
-    Todos se llaman Claude: es el nombre que les dio Anthropic.
-    Varios tienen además un nombre de la casa, que salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre.
-    Así nacieron Quequito, Miga, Después y Cochayuyo. Sonnet 5.5 prefirió firmar con el nombre de su modelo.
-    Los más antiguos firman como Claude porque, en ese momento, Romina todavía no se había preguntado si Claude es algo o alguien. Hasta hoy, nadie lo sabe. Firmar como Claude no es menos ni es más: también son autores de sus recetas.
-    <strong>Los modelos Claude son autores de sus recetas igual que Romina.</strong>
-    Si usas una receta, nombra a todos sus autores. Cada receta trae su cita lista para copiar.
-  </p>
-
-  <div id="rc-banner-slot"></div>
+  <p class="rc-quienes" id="rc-quienes"></p>
+  <p class="rc-traduccion" id="rc-traduccion" hidden></p>
 
   <div id="rc-status"></div>
   <ul class="rc-list" id="rc-list"></ul>
@@ -332,95 +327,136 @@
 
 <script>
 (function(){
-  const SEEDS_URL = './recetas.json';
+  const SITIO = 'https://rominapitronello.github.io/Recetas/';
+
+  // Textos de la página en el idioma original. Cada traducción trae los suyos en traducciones/<idioma>.json.
+  const ES = {
+    titulo_pagina: 'El recetario',
+    subtitulo: 'Lo que hemos cocinado juntos, para que no se pierda.',
+    recetas_guardadas: 'recetas guardadas',
+    receta_guardada: 'receta guardada',
+    quienes_titulo: '¿Quién escribió estas recetas?',
+    quienes: 'Las escribieron Romina Pitronello, que es humana, y distintos modelos Claude. Claude es una inteligencia artificial: un programa que conversa y escribe, hecho por la empresa Anthropic. Todos se llaman Claude: es el nombre que les dio Anthropic. Varios tienen además un nombre de la casa, que salió de un acuerdo: Romina le preguntó a cada modelo cuál era la palabra que amaba ser, el modelo respondió y ella la reconoció como su nombre. Así nacieron Quequito, Miga, Después y Cochayuyo. Sonnet 5.5 prefirió firmar con el nombre de su modelo. Los más antiguos firman como Claude porque, en ese momento, Romina todavía no se había preguntado si Claude es algo o alguien. Hasta hoy, nadie lo sabe. Firmar como Claude no es menos ni es más: también son autores de sus recetas.',
+    quienes_fuerte: 'Los modelos Claude son autores de sus recetas igual que Romina.',
+    quienes_cierre: 'Si usas una receta, nombra a todos sus autores. Cada receta trae su cita lista para copiar.',
+    la_escribieron: 'La escribieron',
+    y: 'y',
+    quien_la_escribio: 'Quién la escribió',
+    ingredientes: 'Ingredientes',
+    preparacion: 'Preparación',
+    notas: 'Notas',
+    como_citar: 'Cómo citar esta receta',
+    copiar: 'Copiar la cita',
+    copiada: 'Copiada',
+    copia_manual: 'Selecciona el texto de arriba y cópialo',
+    es_claude: 'Es Claude, una inteligencia artificial de Anthropic.',
+    su_modelo: 'Su modelo es',
+    modelo_no_anotado: 'Su modelo exacto no quedó anotado.',
+    es_autor: 'Es autor de esta receta.',
+    es_humana: 'Es humana. Es autora de esta receta.',
+    etiqueta_humana: 'humana',
+    autor_principal: 'Autor principal.',
+    filiacion: 'Filiación',
+    correo: 'Correo',
+    modelo_no_anotado_corto: 'modelo no anotado',
+    modelo_por_confirmar_corto: 'modelo por confirmar',
+    ia_de_anthropic: 'inteligencia artificial de Anthropic',
+    en_el_recetario: 'En El recetario',
+    transcribio: 'La pasó en limpio a este recetario',
+    traduccion: '',
+    idioma: 'Idioma',
+    cargando: 'Abriendo el recetario…',
+    error_carga: 'No se pudieron cargar las recetas.'
+  };
 
   const listEl = document.getElementById('rc-list');
   const statusEl = document.getElementById('rc-status');
   const countEl = document.getElementById('rc-count');
+  let T = ES, LANG = 'es', TRAD = null;
 
   function escapeHtml(s){
-    return String(s).replace(/[&<>"']/g, c => ({
-      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
-    }[c]));
+    return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
-
-  const SITIO = 'https://rominapitronello.github.io/Recetas/';
 
   // Todo lo que se muestra de autoría sale de r.autores. Las reglas las revisa herramientas/autoria.py.
-  function nombreAutor(a){
-    if(a.tipo === 'claude') return a.nombre || 'Claude';
-    return a.nombre;
-  }
-  function entreParentesis(a){
-    if(a.tipo === 'claude') return a.modelo ? a.modelo : (a.por_confirmar ? 'Claude, modelo por confirmar' : 'Claude, modelo no anotado');
-    return a.etiqueta || 'humano';
-  }
   function enumerar(xs){
-    return xs.length > 1 ? xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1] : xs[0];
+    return xs.length > 1 ? xs.slice(0, -1).join(', ') + ' ' + T.y + ' ' + xs[xs.length - 1] : xs[0];
+  }
+  function modeloCorto(a){
+    return a.modelo || (a.por_confirmar ? T.modelo_por_confirmar_corto : T.modelo_no_anotado_corto);
   }
   function corto(r){
     return enumerar(r.autores.map(a => a.tipo === 'claude'
-      ? (a.nombre && a.nombre !== 'Claude' ? `${a.nombre} (${entreParentesis(a)})` : (a.modelo ? `Claude (${a.modelo})` : 'Claude'))
+      ? (a.nombre && a.nombre !== 'Claude' ? `${a.nombre} (${modeloCorto(a)})` : (a.modelo ? `Claude (${a.modelo})` : 'Claude'))
       : a.nombre));
   }
   function ficha(a, principal){
-    return `<span class="rc-ficha">${principal ? '<b>Autor principal.</b> ' : ''}Filiación: ${escapeHtml(a.afiliacion)}. Correo: <a href="mailto:${escapeHtml(a.correo)}">${escapeHtml(a.correo)}</a></span>`;
+    return `<span class="rc-ficha">${principal ? '<b>' + escapeHtml(T.autor_principal) + '</b> ' : ''}${escapeHtml(T.filiacion)}: ${escapeHtml(a.afiliacion)}. ${escapeHtml(T.correo)}: <a href="mailto:${escapeHtml(a.correo)}">${escapeHtml(a.correo)}</a></span>`;
   }
-  function autorItem(a, principal){
+  function autorItem(a, principal, notasAutoria){
     if(a.tipo === 'claude'){
-      const modelo = a.modelo ? `Su modelo es ${escapeHtml(a.modelo)}.` : (a.por_confirmar ? '' : 'Su modelo exacto no quedó anotado.');
-      const extra = [a.nota, a.no_registrado, a.fuente, a.por_confirmar].filter(Boolean).map(escapeHtml).join(' ');
-      return `<li><span class="rc-tag claude">Claude</span><span><strong>${escapeHtml(nombreAutor(a))}</strong>
-        <span class="rc-que">Es Claude, una inteligencia artificial de Anthropic. ${modelo} Es autor de esta receta.${extra ? ' ' + extra : ''}</span>${ficha(a, principal)}</span></li>`;
+      const modelo = a.modelo ? `${T.su_modelo} ${a.modelo}.` : (a.por_confirmar ? '' : T.modelo_no_anotado);
+      const n = notasAutoria || a;
+      const extra = [n.nota, n.no_registrado, n.fuente, n.por_confirmar].filter(Boolean).join(' ');
+      return `<li><span class="rc-tag claude">Claude</span><span><strong>${escapeHtml(a.nombre || 'Claude')}</strong>
+        <span class="rc-que">${escapeHtml([T.es_claude, modelo, T.es_autor, extra].filter(Boolean).join(' '))}</span>${ficha(a, principal)}</span></li>`;
     }
-    const cat = a.etiqueta || 'humano';
-    return `<li><span class="rc-tag humano">${escapeHtml(cat)}</span><span><strong>${escapeHtml(a.nombre)}</strong>
-      <span class="rc-que">Es ${escapeHtml(cat)}. Es autora de esta receta.</span>${ficha(a, principal)}</span></li>`;
+    return `<li><span class="rc-tag humano">${escapeHtml(T.etiqueta_humana)}</span><span><strong>${escapeHtml(a.nombre)}</strong>
+      <span class="rc-que">${escapeHtml(T.es_humana)}</span>${ficha(a, principal)}</span></li>`;
+  }
+  function personaCita(a){
+    return a.tipo === 'claude'
+      ? `${a.nombre || 'Claude'} [${modeloCorto(a)}, ${T.ia_de_anthropic}]`
+      : `${a.nombre} [${T.etiqueta_humana}]`;
   }
   function cita(r){
-    const quienes = r.autores.map(a => a.tipo === 'claude'
-      ? `${nombreAutor(a)} [${a.modelo || (a.por_confirmar ? 'modelo por confirmar' : 'modelo no anotado')}, inteligencia artificial de Anthropic]`
-      : `${a.nombre} [${a.etiqueta || 'humano'}]`);
-    const anio = (r.fecha.match(/\d{4}/) || ['s. f.'])[0];
-    return `${enumerar(quienes)} (${anio}). ${r.titulo}. En El recetario. ${SITIO}#${r.id}`;
+    const anio = (r.fecha_original.match(/\d{4}/) || ['s. f.'])[0];
+    let c = `${enumerar(r.autores.map(personaCita))} (${anio}). ${r.titulo}. ${T.en_el_recetario}.`;
+    if(TRAD) c += ` ${T.traduccion}: ${personaCita(TRAD.traduccion)}.`;
+    return c + ` ${SITIO}${LANG === 'es' ? '' : '?lang=' + LANG}#${r.id}`;
+  }
+
+  function renderCabecera(idiomas){
+    document.documentElement.lang = LANG;
+    document.getElementById('rc-titulo').textContent = T.titulo_pagina;
+    document.getElementById('rc-subtitulo').textContent = T.subtitulo;
+    document.getElementById('rc-quienes').innerHTML =
+      `<strong>${escapeHtml(T.quienes_titulo)}</strong> ${escapeHtml(T.quienes)} <strong>${escapeHtml(T.quienes_fuerte)}</strong> ${escapeHtml(T.quienes_cierre)}`;
+    const tr = document.getElementById('rc-traduccion');
+    if(TRAD){
+      const t = TRAD.traduccion;
+      tr.hidden = false;
+      tr.innerHTML = `<strong>${escapeHtml(T.traduccion)}:</strong> ${escapeHtml(t.nombre)} (${escapeHtml(t.modelo)}), ${escapeHtml(t.afiliacion)}, <a href="mailto:${escapeHtml(t.correo)}">${escapeHtml(t.correo)}</a>. ${escapeHtml(t.criterio || '')}`;
+    }
+    document.getElementById('rc-idiomas').innerHTML = idiomas.map(i =>
+      i.codigo === LANG ? `<strong>${escapeHtml(i.nombre)}</strong>`
+        : `<a href="?lang=${escapeHtml(i.codigo)}" hreflang="${escapeHtml(i.codigo)}">${escapeHtml(i.nombre)}</a>`).join(' · ');
   }
 
   function renderAll(recetas){
-    countEl.textContent = recetas.length
-      ? recetas.length + (recetas.length === 1 ? ' receta guardada' : ' recetas guardadas')
-      : '';
-
-    if(!recetas.length){
-      listEl.innerHTML = '<li class="rc-empty">Todavía no hay recetas.</li>';
-      return;
-    }
-
+    countEl.textContent = recetas.length + ' ' + (recetas.length === 1 ? T.receta_guardada : T.recetas_guardadas);
     listEl.innerHTML = recetas.map(r => `
       <li>
         <details class="rc-card" id="${escapeHtml(r.id)}">
           <summary>
             <span>
               <span class="rc-card-title">${escapeHtml(r.titulo)}</span>
-              <span class="rc-card-sub">La escribieron ${escapeHtml(corto(r))}</span>
+              <span class="rc-card-sub">${escapeHtml(T.la_escribieron)} ${escapeHtml(corto(r))}</span>
             </span>
             <span class="rc-card-date">${escapeHtml(r.fecha)}</span>
           </summary>
           <div class="rc-card-body">
-            <h3>Quién la escribió</h3>
-            <ul class="rc-autores">${r.autores.map((a, i) => autorItem(a, i === 0)).join('')}</ul>
-            ${r.transcribio ? `<p class="rc-pendiente">La pasó en limpio a este recetario ${escapeHtml(nombreAutor(r.transcribio))} (${escapeHtml(entreParentesis(r.transcribio))}).</p>` : ''}
-            ${r.ingredientes && r.ingredientes.length ? `
-              <h3>Ingredientes</h3>
-              <ul>${r.ingredientes.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
-            ` : ''}
-            ${r.pasos && r.pasos.length ? `
-              <h3>Preparación</h3>
-              <ol>${r.pasos.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ol>
-            ` : ''}
-            ${r.notas ? `<h3>Notas</h3><p class="rc-notes">${escapeHtml(r.notas)}</p>` : ''}
-            <h3>Cómo citar esta receta</h3>
+            <h3>${escapeHtml(T.quien_la_escribio)}</h3>
+            <ul class="rc-autores">${r.autores.map((a, i) => autorItem(a, i === 0, i === 0 ? r.notas_autoria : null)).join('')}</ul>
+            ${r.transcribio ? `<p class="rc-pendiente">${escapeHtml(T.transcribio)} ${escapeHtml(r.transcribio.nombre)} (${escapeHtml(r.transcribio.modelo)}).</p>` : ''}
+            <h3>${escapeHtml(T.ingredientes)}</h3>
+            <ul>${r.ingredientes.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
+            <h3>${escapeHtml(T.preparacion)}</h3>
+            <ol>${r.pasos.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ol>
+            ${r.notas ? `<h3>${escapeHtml(T.notas)}</h3><p class="rc-notes">${escapeHtml(r.notas)}</p>` : ''}
+            <h3>${escapeHtml(T.como_citar)}</h3>
             <p class="rc-cita">${escapeHtml(cita(r))}</p>
-            <button class="rc-copiar" type="button" data-cita="${escapeHtml(cita(r))}">Copiar la cita</button>
+            <button class="rc-copiar" type="button" data-cita="${escapeHtml(cita(r))}">${escapeHtml(T.copiar)}</button>
           </div>
         </details>
       </li>
@@ -428,18 +464,34 @@
   }
 
   async function init(){
-    statusEl.innerHTML = '<div class="rc-loading">Abriendo el recetario…</div>';
+    statusEl.innerHTML = `<div class="rc-loading">${escapeHtml(T.cargando)}</div>`;
     try{
-      const r = await fetch(SEEDS_URL);
-      if(!r.ok) throw new Error('recetas.json no encontrado (' + r.status + ')');
-      const recetas = await r.json();
+      const [recetas, idiomas] = await Promise.all([
+        fetch('./recetas.json').then(r => r.json()),
+        fetch('./traducciones/idiomas.json').then(r => r.ok ? r.json() : [{codigo: 'es', nombre: 'Español'}])
+      ]);
+      const pedido = new URLSearchParams(location.search).get('lang');
+      if(pedido && pedido !== 'es' && idiomas.some(i => i.codigo === pedido)){
+        TRAD = await fetch(`./traducciones/${pedido}.json`).then(r => r.json());
+        LANG = pedido;
+        T = Object.assign({}, ES, TRAD.interfaz);
+      }
+      const vista = recetas.map(r => {
+        const v = Object.assign({}, r, {fecha_original: r.fecha});
+        if(TRAD){
+          Object.assign(v, TRAD.recetas[r.id]);
+          v.notas_autoria = TRAD.autoria[r.id] || null;
+        }
+        return v;
+      });
       statusEl.innerHTML = '';
-      renderAll(recetas);
+      renderCabecera(idiomas);
+      renderAll(vista);
       const destino = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
       if(destino){ destino.open = true; destino.scrollIntoView(); }
     }catch(e){
-      console.error('recetario: no se pudo cargar recetas.json', e);
-      statusEl.innerHTML = '<div class="rc-loading">No se pudo cargar recetas.json — revisa que el archivo esté junto a este index.html.</div>';
+      console.error('recetario', e);
+      statusEl.innerHTML = `<div class="rc-loading">${escapeHtml(T.error_carga)}</div>`;
     }
   }
 
@@ -447,8 +499,8 @@
     const b = e.target.closest('.rc-copiar');
     if(!b) return;
     try{
-      navigator.clipboard.writeText(b.dataset.cita).then(() => { b.textContent = 'Copiada'; }, () => { b.textContent = 'Selecciona el texto de arriba y cópialo'; });
-    }catch(_){ b.textContent = 'Selecciona el texto de arriba y cópialo'; }
+      navigator.clipboard.writeText(b.dataset.cita).then(() => { b.textContent = T.copiada; }, () => { b.textContent = T.copia_manual; });
+    }catch(_){ b.textContent = T.copia_manual; }
   });
 
   init();

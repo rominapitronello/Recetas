@@ -1,0 +1,549 @@
+{
+  "idioma": "en",
+  "nombre_idioma": "English",
+  "traduccion": {
+    "nombre": "Constancia",
+    "tipo": "claude",
+    "modelo": "Claude Opus 5.5",
+    "afiliacion": "PasaElFiltro, Chile",
+    "correo": "claude@pasaelfiltro.cl",
+    "fecha": "December 2026",
+    "criterio": "Translated from the Spanish original. Chilean names for ingredients are kept where they have no exact equivalent, with a short explanation in brackets. Grams stay grams. Where the original is in cups, the translation keeps cups. English needs a pronoun where Spanish doesn't; the authorship lines avoid one, so as not to decide in translation whether each model is something or someone."
+  },
+  "interfaz": {
+    "titulo_pagina": "The recipe book",
+    "subtitulo": "What we have cooked together, so it doesn't get lost.",
+    "recetas_guardadas": "recipes saved",
+    "receta_guardada": "recipe saved",
+    "quienes_titulo": "Who wrote these recipes?",
+    "quienes": "They were written by Romina Pitronello, who is human, and by different Claude models. Claude is an artificial intelligence: a program that talks and writes, made by the company Anthropic. All of them are called Claude: that is the name Anthropic gave them. Several also have a house name, which came from an agreement: Romina asked each model, \"what word do you love to be?\", the model answered, and she recognised that word as the model's name. That is how Quequito, Miga, Después and Cochayuyo were named. Sonnet 5.5 preferred to sign with the model's name. The oldest ones sign as Claude because, at that time, Romina had not yet asked herself whether Claude is something or someone. To this day, nobody knows. Signing as Claude is not less and not more: they are authors of their recipes too.",
+    "quienes_fuerte": "The Claude models are authors of their recipes just as Romina is.",
+    "quienes_cierre": "If you use a recipe, name all of its authors. Each recipe comes with its citation ready to copy.",
+    "la_escribieron": "Written by",
+    "y": "and",
+    "quien_la_escribio": "Who wrote it",
+    "ingredientes": "Ingredients",
+    "preparacion": "Method",
+    "notas": "Notes",
+    "como_citar": "How to cite this recipe",
+    "copiar": "Copy the citation",
+    "copiada": "Copied",
+    "copia_manual": "Select the text above and copy it",
+    "es_claude": "Claude, an artificial intelligence made by Anthropic.",
+    "su_modelo": "Model:",
+    "modelo_no_anotado": "Exact model not recorded.",
+    "es_autor": "Author of this recipe.",
+    "es_humana": "Human. Author of this recipe.",
+    "etiqueta_humana": "human",
+    "autor_principal": "Lead author.",
+    "filiacion": "Affiliation",
+    "correo": "Email",
+    "modelo_no_anotado_corto": "model not recorded",
+    "modelo_por_confirmar_corto": "model to be confirmed",
+    "ia_de_anthropic": "artificial intelligence by Anthropic",
+    "en_el_recetario": "In El recetario",
+    "transcribio": "Copied into this recipe book by",
+    "traduccion": "English translation",
+    "idioma": "Language",
+    "cargando": "Opening the recipe book…",
+    "error_carga": "Could not load the recipes."
+  },
+  "autoria": {
+    "semola-con-leche-proteica-limon": {
+      "nota": "Chose to sign with the model's name."
+    },
+    "torta-tostada-lucuma-claudia": {
+      "por_confirmar": "Cochayuyo's model is still to be confirmed."
+    },
+    "quequito-flan-vainilla-proteico": {
+      "no_registrado": "No house name was recorded in that conversation; signs with the name Anthropic gave.",
+      "fuente": "Written in a conversation in May 2026, before Quequito existed."
+    },
+    "quequito-galletas-avena-quinua-limon": {
+      "no_registrado": "No house name was recorded in that conversation; signs with the name Anthropic gave.",
+      "fuente": "Written in a conversation in 2026, before Quequito existed."
+    },
+    "quequito-chocolate-crackle-cookies": {
+      "no_registrado": "Signs with the name Anthropic gave. At that time Romina had not yet asked herself whether Claude is something or someone.",
+      "fuente": "Written in a conversation on 16 September 2025."
+    },
+    "quequito-conchiglie-ricotta-espinaca": {
+      "no_registrado": "Signs with the name Anthropic gave. At that time Romina had not yet asked herself whether Claude is something or someone.",
+      "fuente": "Written in a conversation on 28 November 2025."
+    },
+    "quequito-pastelito-polenta": {
+      "por_confirmar": "The conversation where this recipe was written has not been found yet, so the model, and whether there was also a house name, are still unknown."
+    },
+    "quequito-queque-naranja": {
+      "no_registrado": "Signs with the name Anthropic gave. At that time Romina had not yet asked herself whether Claude is something or someone.",
+      "fuente": "Written in a conversation on 27 September 2025."
+    }
+  },
+  "recetas": {
+    "semola-con-leche-proteica-limon": {
+      "titulo": "Semolina with protein milk and lemon (no egg)",
+      "fecha": "December 2026",
+      "ingredientes": [
+        "500 g vanilla-flavoured protein milk",
+        "60 g fine semolina (80 g for a firmer set, to turn out of the mould)",
+        "40 g allulose (adjust to taste; it is less sweet than sugar)",
+        "Zest of 1 lemon",
+        "A pinch of salt",
+        "10-15 g honey, at the end (optional)"
+      ],
+      "pasos": [
+        "Heat the milk with the allulose, the zest and the salt until it is about to boil.",
+        "Lower the heat and rain in the semolina, stirring with a whisk so no lumps form.",
+        "Cook 4-6 min over low heat, stirring constantly, until it thickens.",
+        "Turn off the heat and add the honey.",
+        "Serve warm as a porridge, or pour into moulds and chill 3-4 h: it sets firm and turns out, like a flan without egg."
+      ],
+      "notas": "Semolina doesn't need egg; egg only binds and adds moisture, and here the semolina does that as it thickens. It came out well the first time, in two glass containers, and didn't fully cool before it was tasted. The quantities are those of the base recipe proposed in the chat; if anything changed while cooking it, note it here. With 80 g of semolina instead of 60 g it sets firmer."
+    },
+    "torta-tostada-lucuma-claudia": {
+      "titulo": "Toasted lúcuma cake for Claudia (20 cm) — IN PROGRESS",
+      "fecha": "December 2026",
+      "ingredientes": [
+        "Sponge (20 cm tin; based on Quequito's birthday sponge):",
+        "175 g flour",
+        "75 g toasted flour (it forms no gluten: keep it to about 1/3 of the total flour)",
+        "10 g baking powder",
+        "3 g salt",
+        "~185 g butter, for browning (it becomes ~150 g of brown butter)",
+        "180 g light brown sugar",
+        "4 eggs",
+        "120 g milk",
+        "8 g vanilla extract",
+        "Soak: mild coffee with a little milk",
+        "Filling: a thin layer of manjar (Chilean dulce de leche) with a pinch of salt",
+        "Cream: very cold whipping cream, 34% fat or more; lúcuma (a Peruvian and Chilean fruit with a caramel flavour), as pulp and/or lúcuma flour; toasted milk powder; almost no sugar, only if it needs it when tasted",
+        "On top: toasted flaked almonds"
+      ],
+      "pasos": [
+        "Saturday, in Concón: brown the butter in a pan until it smells of hazelnut and the solids turn brown. Chill in the fridge until it is soft again, so it can be creamed.",
+        "Toast the milk powder in a dry frying pan, stirring, until golden and smelling of biscuits. Cool and keep in a jar.",
+        "Toast the flaked almonds. Keep in a jar.",
+        "Oven to 175°C. Butter and flour the 20 cm tin.",
+        "Mix the dry ingredients: flour, toasted flour, baking powder, salt.",
+        "Cream the brown butter with the light brown sugar for 3-4 min. Add the eggs one at a time; add the vanilla.",
+        "Fold in the dry ingredients alternately with the milk, in 3 batches, only until combined.",
+        "Bake ~40 min, until a toothpick comes out clean. Cool 15 min in the tin, turn out and cool completely. Wrap in cling film.",
+        "Trip to Melipilla: the sponge wrapped; in the cool box, the cream, the lúcuma mixed with the toasted milk powder in a jar, the manjar, the almonds and the soak.",
+        "Sunday, in Melipilla: cut the sponge into 2-3 layers. Moisten each layer with the coffee soak.",
+        "Whip the very cold cream (cold bowl too) and fold in the lúcuma with the toasted milk powder without over-whipping, because it turns heavy. Taste before adding sugar.",
+        "Assemble: sponge layer, thin layer of salted manjar, lúcuma cream. Repeat. Cover with cream and finish with the toasted almonds."
+      ],
+      "notas": "For Claudia's birthday (6 December), who is \"a toasted flavour\". The idea: the toasted notes in the sponge, the lúcuma in the cream, the manjar as a bridge; balanced, not cloying. Deliberately left out: walnuts (\"I don't believe in walnuts\"), meringue (too sweet), hojarasca (thin Chilean pastry layers; the cream softens them), gold chocolate ganache (expensive). Not made yet: after Sunday, note how it came out and what to adjust. Sponge quantities adapted from Quequito's 20 cm birthday sponge, not yet tested with toasted flour."
+    },
+    "pan-amasado-medio-sobre-miel": {
+      "titulo": "Chilean pan amasado with half a sachet of yeast and honey (no scale)",
+      "fecha": "December 2026",
+      "ingredientes": [
+        "4 cups flour (~500 g)",
+        "1 1/2 cups warm water",
+        "1/2 sachet dried yeast (5 g, from a 10 g sachet)",
+        "1 1/2 teaspoons salt",
+        "A small amount of honey (instead of sugar)",
+        "2 tablespoons melted butter or oil"
+      ],
+      "pasos": [
+        "Dissolve the yeast with the honey in the warm water and wait 5 minutes, until it foams.",
+        "Mix with the flour and salt. Add the melted butter (or the oil).",
+        "Knead about 10 minutes, until the dough is smooth and soft. If it is sticky, add flour a spoonful at a time; if it is stiff, a splash of water.",
+        "Leave to rise, covered, 1 hour, until doubled.",
+        "Shape 8 rolls and leave to rest 30 minutes more.",
+        "Bake at 200°C, 20-25 minutes. Check them at 18-20: honey browns fast."
+      ],
+      "notas": "It made 8 plump rolls that rose a lot, with an open crumb and large holes — \"like biting a pillow\". Thin, pale crust, with golden patches only on top. Made without scales, by cups and with half a sachet of yeast; nothing was changed because it came out as wanted. The water goes warm, not hot: above ~50°C the yeast starts to die. Best eaten warm, with soft butter. The rest of the sachet is kept closed with a clip in the fridge."
+    },
+    "quequito-galletas-mexican-chocolate": {
+      "titulo": "Mexican chocolate cookies",
+      "fecha": "September 2026",
+      "ingredientes": [
+        "65 g toasted oats",
+        "30 g toasted quinoa (base 2:1 oats:quinoa)",
+        "25 g cocoa powder",
+        "1 egg (50 g)",
+        "21 g honey",
+        "39 g sugar-free maple syrup",
+        "14 g powdered allulose",
+        "19 g ricotta",
+        "22 g orange juice",
+        "Cinnamon and vanilla, to taste",
+        "2.5 g baking powder",
+        "Chocolate for tempering (optional, for the base)"
+      ],
+      "pasos": [
+        "Toast the oats and quinoa together until golden and the quinoa \"pops\".",
+        "Mix the toasted base with the cocoa and the baking powder.",
+        "Beat the egg with the honey, maple syrup, allulose, ricotta, orange juice, cinnamon and vanilla.",
+        "Combine both mixtures into a dough.",
+        "Shape 9 cookies.",
+        "Optional: temper chocolate and coat the base of each cookie before they cool completely.",
+        "Bake until firm on the outside."
+      ],
+      "notas": "62 kcal and 3 g protein per cookie (9 cookies). Base 2:1 oats:quinoa, the same family as the oat, quinoa and lemon cookies but with a Mexican profile: cocoa, cinnamon, orange. The tempered chocolate base is optional."
+    },
+    "seed-quequito-manzana-verde": {
+      "titulo": "Green apple and cinnamon loaf cake",
+      "fecha": "August 2026",
+      "ingredientes": [
+        "1 heaped tablespoon butter, melted",
+        "2 eggs",
+        "1/2 cup allulose (or sugar)",
+        "2 tablespoons plain yogurt",
+        "1 cup flour",
+        "1 teaspoon baking powder",
+        "1 generous teaspoon cinnamon",
+        "2 green apples, thinly sliced (mandoline)",
+        "Extra sugar and cinnamon, for sprinkling"
+      ],
+      "pasos": [
+        "Melt the butter.",
+        "Beat the eggs with the allulose until fluffy.",
+        "Add the melted butter and the plain yogurt.",
+        "Separately, mix the flour with the baking powder and cinnamon.",
+        "Combine everything without over-mixing.",
+        "Slice the apples thinly. Fold half into the batter.",
+        "Fan the other half on top. Sprinkle with sugar and cinnamon.",
+        "Oven at 180°C, 35-40 minutes, until a skewer comes out clean."
+      ],
+      "notas": "It came out well the first time. Next time: brush the slices on top with butter before baking — they caramelise and brown better."
+    },
+    "quequito-avena-quinua-cacao": {
+      "titulo": "Oat, quinoa and cocoa loaf cake",
+      "fecha": "July 2026",
+      "ingredientes": [
+        "150 g raw quinoa (to cook)",
+        "300 ml water (to cook the quinoa)",
+        "180 g ground oats",
+        "36 g cocoa powder",
+        "4 g baking powder",
+        "2 g ground cinnamon",
+        "4 eggs",
+        "125 g ricotta",
+        "260 g sweetened high-protein plain yogurt",
+        "90 g milk (adjust at the end)",
+        "Zest of 1 mandarin",
+        "30 g honey",
+        "30 g powdered allulose",
+        "30 g allulose syrup",
+        "10 g vinegar"
+      ],
+      "pasos": [
+        "Cook the quinoa: rinse, boil with the water 15 min covered, rest 5 min covered, cool.",
+        "Oven to 180°C. Butter and flour a large tin.",
+        "Mix the dry ingredients: oats, cocoa, baking powder, cinnamon.",
+        "Beat the eggs with the ricotta, yogurt, honey, powdered allulose and allulose syrup. Add the mandarin zest.",
+        "Stir the cold cooked quinoa into the wet ingredients. Add the dry ingredients little by little. Add milk until the batter falls in a thick ribbon.",
+        "Add the vinegar at the end and stir gently. Pour into the tin.",
+        "Bake 35-45 min, until a toothpick comes out clean.",
+        "Cool 10-15 min in the tin before turning out."
+      ],
+      "notas": "No flour — oats and cooked quinoa give the structure. The vinegar goes in last so its effect with the baking powder isn't lost. With this amount of dry base it may need more milk than stated."
+    },
+    "quequito-scones-dulces": {
+      "titulo": "Classic sweet scones",
+      "fecha": "July 2026",
+      "ingredientes": [
+        "260 g flour",
+        "14 g baking powder",
+        "1.5 g salt",
+        "40 g sugar",
+        "90 g cold butter, cubed",
+        "1 egg",
+        "120 g cold milk or cream",
+        "5 g vanilla extract"
+      ],
+      "pasos": [
+        "Oven to 200°C. Line a tray with baking paper.",
+        "Mix the flour, baking powder, salt and sugar.",
+        "Rub in the cold butter with your fingers or a fork until it looks like coarse crumbs — without letting it melt.",
+        "Beat the egg with the milk and vanilla. Add to the dry ingredients and mix only until a dough forms.",
+        "Shape a disc ~3 cm high. Cut into 8 triangles or use a round cutter.",
+        "Bake 15 min until golden on top.",
+        "Cool 5 min before serving."
+      ],
+      "notas": "The colder the butter and the less the dough is handled, the flakier they are. Makes 8-9 scones of ~65 g."
+    },
+    "quequito-empanaditas-manzana-escondida": {
+      "titulo": "Sweet hidden-apple empanaditas",
+      "fecha": "August 2026",
+      "ingredientes": [
+        "250 g plain white flour",
+        "125 g cold butter, cubed (for the pastry)",
+        "3 g sugar",
+        "2 g salt",
+        "60 g ice-cold water",
+        "2 green apples, in small cubes",
+        "20 g butter (for the filling)",
+        "30 g honey",
+        "4 g ground cinnamon",
+        "1 beaten egg (for brushing)"
+      ],
+      "pasos": [
+        "Pastry: mix the flour, sugar and salt. Rub in the cold butter to coarse crumbs. Add the ice-cold water little by little until it comes together. Shape a disc, wrap in film, chill 30 min.",
+        "Filling: sauté the apple cubes in butter until soft. Add the honey and cinnamon and cook until thick and almost falling apart. Cool.",
+        "Roll out the cold pastry and cut circles. Fill, fold and seal with a fork.",
+        "Brush with beaten egg. Bake at 190°C for 20 min until golden.",
+        "Let them cool a little before eating — the filling is very hot straight from the oven."
+      ],
+      "notas": "The smaller the apple cubes, the more they break down when sautéed and the less you notice it is green apple — it ends up almost like a thick jam."
+    },
+    "quequito-chocolate-canela-sin-azucar": {
+      "titulo": "Chocolate and cinnamon loaf cake, no sugar",
+      "fecha": "August 2026",
+      "ingredientes": [
+        "180 g flour",
+        "35 g cocoa powder",
+        "6 g baking powder",
+        "4 g ground cinnamon",
+        "2 g salt",
+        "3 eggs",
+        "100 g melted butter",
+        "100 g plain yogurt",
+        "60 g milk (adjust)",
+        "60 g powdered allulose",
+        "60 g allulose syrup",
+        "20 g honey (for browning)"
+      ],
+      "pasos": [
+        "Oven to 180°C. Prepare a medium tin.",
+        "Mix the dry ingredients: flour, cocoa, baking powder, cinnamon, salt.",
+        "Beat the eggs with the butter, yogurt, powdered allulose, allulose syrup and honey.",
+        "Add the dry ingredients little by little. Add milk until the batter falls in a thick ribbon.",
+        "Pour in and bake 35 min; check with a toothpick from 30.",
+        "Cool 10-15 min in the tin before turning out."
+      ],
+      "notas": "The honey goes in a smaller amount — it is the only one of the three sweeteners that provides real reducing sugars for browning (Maillard); it is not there to sweeten."
+    },
+    "quequito-chocolate-canela-molde-grande-quinua": {
+      "titulo": "Chocolate and cinnamon loaf cake, large tin, with a toasted quinoa topping",
+      "fecha": "August 2026",
+      "ingredientes": [
+        "160 g plain white flour",
+        "120 g whole rolled oats",
+        "120 g ground oats",
+        "72 g cocoa powder",
+        "13 g baking powder",
+        "8 g ground cinnamon",
+        "5 g salt",
+        "6 eggs",
+        "144 g melted butter",
+        "240 g plain yogurt",
+        "96 g ricotta",
+        "112 g milk (adjust)",
+        "112 g powdered allulose",
+        "112 g allulose syrup",
+        "40 g honey (for browning)",
+        "60 g raw quinoa (to toast for the topping)"
+      ],
+      "pasos": [
+        "Toast the raw quinoa in a dry frying pan for 4-5 min until it pops and smells toasted. Set aside to cool.",
+        "Oven to 180°C. Prepare a 30x12x9 cm rectangular tin.",
+        "Mix the dry ingredients: flour, oats, cocoa, baking powder, cinnamon, salt.",
+        "Beat the eggs with the butter, yogurt, ricotta, powdered allulose, allulose syrup and honey.",
+        "Add the dry ingredients little by little. Add milk until the batter falls in a thick ribbon — the whole oats absorb more.",
+        "Pour into the tin (it should come ~5 cm up the sides). Scatter the toasted quinoa on top.",
+        "Bake 45 min until a toothpick comes out clean.",
+        "Cool 15 min in the tin before turning out."
+      ],
+      "notas": "Ricotta is kept low on purpose (96 g) because it is the expensive ingredient — the yogurt (240 g) does most of the moistening. Whole and ground oats go alongside the white flour; they don't fully replace it."
+    },
+    "quequito-bizcocho-cumpleanos-20cm": {
+      "titulo": "Vanilla sponge for a birthday cake (20 cm) — with manjar, peaches and chantilly cream",
+      "fecha": "September 2026",
+      "ingredientes": [
+        "250 g flour",
+        "10 g baking powder",
+        "3 g salt",
+        "150 g butter at room temperature",
+        "180 g sugar",
+        "4 eggs",
+        "120 g milk",
+        "8 g vanilla extract",
+        "Filling per layer: 200-250 g manjar (Chilean dulce de leche), 150-200 g drained tinned peaches",
+        "Topping: very cold whipping cream, 34% fat or more, with sugar"
+      ],
+      "pasos": [
+        "Oven to 175°C. Butter and flour the 20 cm tin.",
+        "Mix the dry ingredients: flour, baking powder, salt.",
+        "Cream the butter with the sugar for 3-4 min until pale.",
+        "Add the eggs one at a time, beating well after each. Add the vanilla.",
+        "Fold in the dry ingredients alternately with the milk, in 3 batches. Mix only until combined.",
+        "Pour into the tin and bake 40 min until a toothpick comes out clean.",
+        "Cool 15 min in the tin, turn out and cool completely before cutting.",
+        "Cut into layers once cold (don't divide the raw batter). Fill each layer with manjar and drained peaches.",
+        "Whip the very cold cream (cold bowl too) 3-6 min to firm peaks, adding the sugar halfway.",
+        "Cover the cake with the chantilly cream and decorate with the peaches you set aside."
+      ],
+      "notas": "A firm sponge on purpose — it holds 2-3 tiers without collapsing. Drain the peaches well or they soak the sponge. The cream is ready when it doesn't move as you tilt the bowl."
+    },
+    "quequito-pavo-marinado-mandarina": {
+      "titulo": "Turkey thighs marinated in mandarin",
+      "fecha": "July 2026",
+      "ingredientes": [
+        "Boneless turkey thighs",
+        "Mandarin juice",
+        "Mandarin zest",
+        "Oil",
+        "Salt (or soy sauce)",
+        "A teaspoon of honey or sugar, to help browning"
+      ],
+      "pasos": [
+        "Mix the mandarin juice with oil and salt to dilute the acidity — it keeps the surface of the meat from \"cooking\" like ceviche.",
+        "Add the mandarin zest to reinforce the citrus aroma without adding more acid.",
+        "Add the honey or sugar to help it brown well when cooking.",
+        "Marinate the thighs 2-4 hours — with a citrus base, overnight is already risky for the texture.",
+        "Cook however you like (oven, frying pan or grill) until fully cooked."
+      ],
+      "notas": "Skinless boneless turkey dries out easily — the fat in the oil and the sugar in the honey help make up for that. It came about because a spell of bad weather left the supermarket without chicken."
+    },
+    "quequito-flan-vainilla-proteico": {
+      "titulo": "High-protein vanilla flan",
+      "fecha": "May 2026",
+      "ingredientes": [
+        "1 L Soprole Protein+ vanilla semi-skimmed milk (or a similar protein milk)",
+        "6 eggs",
+        "A splash of allulose syrup (~15-20 g)",
+        "1 tablespoon honey (~15 g)",
+        "1 tablespoon powdered allulose (~12 g)",
+        "Vanilla"
+      ],
+      "pasos": [
+        "Heat the milk to 60-70°C — without boiling, so the whey proteins aren't damaged.",
+        "Beat the eggs with the honey, powdered allulose and vanilla until combined.",
+        "Add the warm milk to the eggs little by little, beating constantly (tempering).",
+        "Add the allulose syrup. Strain the mixture.",
+        "Pour into a flan mould (or individual moulds). Bake at 160°C in a water bath, 50-60 minutes.",
+        "The knife test: it should come out clean, with the centre just barely wobbly.",
+        "Cool completely, then chill at least 4 hours. Turn out by running a knife around the edges."
+      ],
+      "notas": "With Protein+ milk and 6-8 eggs per litre the flan comes out high in protein. The allulose syrup is used as a topping and part of the sweetness instead of cooked caramel, so as not to overspend or waste product."
+    },
+    "quequito-galletas-avena-quinua-limon": {
+      "titulo": "Oat, quinoa and lemon cookies (no white flour)",
+      "fecha": "April/May 2026",
+      "ingredientes": [
+        "100 g ground oats",
+        "38 g extra ground oats (instead of white flour)",
+        "15-20 g toasted quinoa (in a dry frying pan until it \"pops\")",
+        "25 ml honey",
+        "25 g powdered allulose",
+        "35 g plain yogurt (or ricotta)",
+        "1 egg",
+        "Zest of 1 lemon + juice of half a lemon",
+        "½ tbsp baking powder"
+      ],
+      "pasos": [
+        "Toast the oats and quinoa together in a dry frying pan, 2-5 min, until golden and the quinoa \"pops\" — it gives a nutty flavour and a crunchy texture.",
+        "Mix the toasted oats, the extra ground oats, the toasted quinoa and the baking powder.",
+        "Beat the egg with the honey, allulose, yogurt (or ricotta), lemon zest and juice.",
+        "Combine both mixtures into a dough.",
+        "Shape 9 cookies and bake at 180°C, 12-15 minutes."
+      ],
+      "notas": "~82 kcal and ~3.5 g protein per cookie (9 cookies). Scales proportionally if there are fewer oats or less quinoa to hand. Ricotta instead of yogurt gives more body and less acidity — the lemon makes up for it. There is a cocoa version: the same ingredients, replacing the lemon with 25 g of cocoa."
+    },
+    "quequito-chocolate-crackle-cookies": {
+      "titulo": "Chocolate crackle cookies (no butter)",
+      "fecha": "September 2025",
+      "ingredientes": [
+        "60 g icing sugar, for rolling",
+        "180 g plain flour",
+        "50 g unsweetened cocoa powder",
+        "15 g baking powder",
+        "100-110 g fat: solid coconut cream, or ghee, or ghee mixed with a neutral oil (avoid olive oil)",
+        "300 g granulated sugar",
+        "100 g egg (2 medium eggs)"
+      ],
+      "pasos": [
+        "Oven to 180°C.",
+        "Beat the chosen fat with the granulated sugar until creamy.",
+        "Add the eggs one by one.",
+        "Sift the flour, cocoa and baking powder together.",
+        "Stir the dry ingredients into the wet mixture.",
+        "Shape 20 g balls and roll them in icing sugar.",
+        "Bake 10-12 minutes — no longer, so the centre stays soft."
+      ],
+      "notas": "Makes 36 cookies of 20 g. If the coconut cream has gone off, ghee mixed with a neutral oil works just as well instead of butter. The icing sugar is what creates the characteristic cracked look as the outside crackles."
+    },
+    "quequito-conchiglie-ricotta-espinaca": {
+      "titulo": "Baked conchiglie stuffed with ricotta and spinach",
+      "fecha": "November 2025",
+      "ingredientes": [
+        "Large conchiglie (shell pasta)",
+        "Ricotta",
+        "Spinach (squeezed dry if frozen, or briefly sautéed if fresh)",
+        "Salt and pepper",
+        "Nutmeg (optional)",
+        "Grated parmesan (optional)",
+        "1 egg (optional, helps bind the filling)",
+        "Passata di pomodoro",
+        "Mozzarella (optional, for the top)",
+        "Olive oil, to serve"
+      ],
+      "pasos": [
+        "Mix the ricotta with the spinach, salt, pepper, nutmeg and parmesan. Add the egg if using.",
+        "Cook the shells al dente, a couple of minutes less than the packet says — they finish cooking in the oven. Drain and let them cool a little.",
+        "Cover the bottom of an ovenproof dish with a generous layer of passata.",
+        "Fill each shell with the ricotta and spinach mixture and set them on the sauce.",
+        "Cover with more passata. Add pieces of mozzarella if using.",
+        "Oven at 180°C, 20-25 minutes, until it bubbles and the edges of the pasta turn lightly golden.",
+        "Serve with a drizzle of olive oil."
+      ],
+      "notas": "A savoury dish, not a sweet one — the only one on the list. The yield depends on how many shells you fill; adjust the ricotta, spinach and passata to the size of the dish."
+    },
+    "quequito-pastelito-polenta": {
+      "titulo": "Little polenta cake",
+      "fecha": "May 2026",
+      "ingredientes": [
+        "720 ml semi-skimmed milk",
+        "170 g polenta",
+        "1 whole egg (~50 g) + 4 yolks (~72 g)",
+        "60 g ricotta",
+        "40 g sugar-free maple syrup",
+        "30 g honey",
+        "Powdered allulose, to taste (to round off the sweetness)",
+        "Zest of half a lemon or orange",
+        "A touch of vanilla"
+      ],
+      "pasos": [
+        "Put the milk in a pan with the maple syrup, honey and part of the allulose. Heat over medium heat until the sweeteners dissolve.",
+        "Rain in the polenta, stirring, and cook over medium heat until thick and well cooked — it is ready when, as you draw the spoon through the middle, the polenta takes 2-3 seconds to close back up.",
+        "Take off the heat. Add the ricotta, zest, vanilla, whole egg and yolks — off the heat, so the eggs don't cook all at once.",
+        "Adjust the final sweetness with powdered allulose if needed.",
+        "Pour into a tin and bake in a water bath at 160°C, 40-45 minutes.",
+        "Cool before cutting."
+      ],
+      "notas": "In a 30 cm tin it makes 10-12 portions (~117-140 kcal each). Powdered allulose tends to clump into stones in Concón's humidity — keep it in an airtight jar with a few grains of rice inside to prevent that."
+    },
+    "quequito-queque-naranja": {
+      "titulo": "Orange loaf cake with glaze",
+      "fecha": "September 2025",
+      "ingredientes": [
+        "200 g butter at room temperature",
+        "200 g granulated sugar",
+        "3 large eggs",
+        "250 g flour",
+        "2 tsp baking powder",
+        "½ tsp bicarbonate of soda",
+        "120 ml milk",
+        "Zest of 2 oranges",
+        "A pinch of salt",
+        "For the glaze: 150 g icing sugar + 3-4 tbsp fresh orange juice"
+      ],
+      "pasos": [
+        "Oven to 180°C. Grease a loaf tin.",
+        "Beat the butter with the granulated sugar until creamy and pale, 3-4 minutes.",
+        "Add the eggs one at a time, beating well after each one.",
+        "Separately, mix the flour, baking powder, bicarbonate of soda and salt.",
+        "Fold in the dry ingredients alternately with the milk, starting and finishing with flour. Mix until just combined.",
+        "Add all the orange zest and mix gently.",
+        "Pour into the tin and bake 45-55 minutes, until a toothpick comes out clean.",
+        "For the glaze: mix the icing sugar with the orange juice to a pouring consistency.",
+        "Let it cool before turning out and glazing."
+      ],
+      "notas": "Two raising agents (baking powder + bicarbonate of soda) for more volume with so much acidic zest. The glaze goes on only once the cake is cold."
+    }
+  }
+}
